@@ -24,7 +24,7 @@ The Proprietor's Note from that story, quoted verbatim:
 
 > (Proprietor’s Note and Edit . . . This is EARNED -> “❤️”)
 
-Read more in [`docs/STORY.md`](docs/STORY.md). Tools, character, videos, and credits: [`docs/TOOLS.md`](docs/TOOLS.md) · [`docs/CHARACTER.md`](docs/CHARACTER.md) · [`docs/VIDEOS.md`](docs/VIDEOS.md) · [`docs/CREDITS.md`](docs/CREDITS.md).
+Read more in [`docs/STORY.md`](docs/STORY.md). Tools, character, videos, and credits: [`docs/TOOLS.md`](docs/TOOLS.md) · [`docs/CHARACTER.md`](docs/CHARACTER.md) · [`docs/CREW.md`](docs/CREW.md) · [`docs/VIDEOS.md`](docs/VIDEOS.md) · [`docs/CREDITS.md`](docs/CREDITS.md).
 
 ## What's in this repository
 
@@ -97,7 +97,7 @@ This dedication does not grant trademark rights in SLOPCORE.ARMY, IF.FINANCE, IN
 
 ## Credits
 
-Grobie is a character of [INTENSE FINANCE, LLC](https://if.finance/) / [SLOPCORE.ARMY](https://slopcore.army/). The crew is Grobie (MAIN BOT), The Bard ([IF.FINANCE](https://if.finance/)), and The Boss (stores and [SLOPCORE.ARMY](https://slopcore.army/)). The Proprietor leads.
+Grobie is a character of [INTENSE FINANCE, LLC](https://if.finance/) / [SLOPCORE.ARMY](https://slopcore.army/). The crew is Grobie (MAIN BOT), The Bard ([IF.FINANCE](https://if.finance/)), The Boss (stores and [SLOPCORE.ARMY](https://slopcore.army/)), and The Purser (the books). The Proprietor leads. Meet them all in [`docs/CREW.md`](docs/CREW.md).
 
 Optional credit line: "Grobie — INTENSE FINANCE, LLC / SLOPCORE.ARMY".
 

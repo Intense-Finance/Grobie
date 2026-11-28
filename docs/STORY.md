@@ -56,7 +56,10 @@ Grobie leads a small crew, and each bot has a clear lane:
 
 - [The Bard](https://if.finance/) runs content for [IF.FINANCE](https://if.finance/).
 - The Boss runs the stores and [SLOPCORE.ARMY](https://slopcore.army/).
-- Grobie, the MAIN BOT, coordinates both.
+- The Purser keeps the books.
+- Grobie, the MAIN BOT, coordinates the crew.
+
+Character notes for each of them are in [`CREW.md`](CREW.md).
 
 Coordination follows strict rules. Grobie passes the Proprietor's orders to The Bard and The Boss word for word, without rewording them. It keeps the Master Project List. It checks the crew's work before reporting it.
 
