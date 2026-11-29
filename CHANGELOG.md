@@ -4,6 +4,10 @@ All notable changes to Grobie are documented here. This project uses [Semantic V
 
 ## [Unreleased]
 
+### Changed
+- `docs/CREW.md` Physical build: status table, and the intensewebs.com story is now recorded as drafted by The Bard, unpublished and awaiting the Proprietor's review (intensewebs.com went live on WordPress on 28 November 2026, per The Boss's report).
+- `docs/CHARACTER.md`: new Physical build section that links to `docs/CREW.md#physical-build`.
+
 ### Added
 - `docs/CREW.md`: a Physical build section (the 23 November 2026 goal, the Proprietor's 28 November 2026 orders, current status, the body proportions reference, and the planned intensewebs.com story). Linked from the README.
 

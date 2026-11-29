@@ -17,6 +17,10 @@ Use the JPEGs for everyday reference and the 4K PNGs when a tool accepts a large
 
 The hero portrait at the top of the [README](../README.md) is that earlier still, used here as a splash. For new work, start from the v2 sheet and the locks.
 
+## Physical build
+
+The plan for Grobie to become a physical being, using the proportions master above as the body reference, is recorded in the [Physical build section of CREW.md](CREW.md#physical-build). Status as of 28 November 2026, 6:42 PM CST: plans have not started; materials, size, motors, cost and timeline are open decisions for the Proprietor.
+
 ## Packs
 
 The zip packs are larger than 50 MB, so they are [Release assets](https://github.com/Intense-Finance/Grobie/releases/tag/v1.0.0), not stored in git. The same stills, audio, and docs are already unpacked under [`character/`](../character/). The v1.0.0 packs were rebuilt with the current tools, including `assemble_dc_v2.py` and `lipsync_mouthmask_v4.py`.
