@@ -1,0 +1,92 @@
+# The Boss — physical build
+
+## Purpose and build order
+
+The Boss runs the stores and [SLOPCORE.ARMY](https://slopcore.army/). The crew page calls him the quartermaster-engineer of the crew: he counts every crate and keeps the shelves full. Quiet, steady, and stronger than he looks. See the [crew page](../CREW.md#the-boss).
+
+**Build order:** right after Grobie, together with The Bard. The Proprietor said this at 6:11 PM CST on 11/28/2026: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED."
+
+These plans have just started. There are no models and no analysis yet.
+
+## Look reference
+
+- Full-body studio still: [`character/crew/the-boss/boss-fullbody-studio.jpg`](../../character/crew/the-boss/boss-fullbody-studio.jpg)
+- Transparent cutout: [`character/crew/the-boss/boss-fullbody-cutout.png`](../../character/crew/the-boss/boss-fullbody-cutout.png)
+- Scene stills in [`character/crew/the-boss/`](../../character/crew/the-boss/): `boss-standing-proud.jpg`, `boss-welding-torpedo.jpg`, `boss-admiring-torpedo.jpg`, `boss-toasting-rum.jpg`
+- LOVE SPAM torpedo stills and cutout, same folder (a signature build, not part of the body)
+- Crew notes: [CREW.md, The Boss](../CREW.md#the-boss)
+- License for the art: [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt)
+
+The published look: an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and compact (shorter and broader than Grobie on purpose). Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt. Palette: charcoal, copper and bronze, dark red metallic.
+
+The full-body still matches that description: a short, broad metallic figure in cap, goggles, coat, apron, belt and boots, with bronze arms and segmented hands, and the large key hanging from the belt.
+
+## Proportions
+
+There is no Boss proportions sheet in the repository, and the stills have no measurement marks. The crew page and the art agree that this figure is stocky and compact, shorter and broader than Grobie on purpose, with relatively short legs and a large head compared with Grobie's slim lock. **Real height and scale are TBD.** A Boss proportions sheet is listed under Decisions needed.
+
+## Body plan
+
+Each item is an open question. Notes below come from the published look and add no numbers.
+
+### Frame
+
+- A short, broad humanoid workshop-automaton frame, as in the full-body still: construction and materials **TBD.**
+- Whether the cap, goggles, coat, apron, belt, key and boots are worn accessories, or part of the body: **TBD.**
+- The furnace glow at the neck seams is a look to match, not a decision about a real furnace. How that glow is made: **TBD.**
+
+### Joints / degrees of freedom
+
+- Which joints, and how many degrees of freedom at each: **TBD.**
+- The art shows standing, welding, admiring and toasting poses. Ranges of motion to support work like that: **TBD.**
+- Actuators and limits: **TBD.**
+
+### Hands
+
+- The art shows bronze, segmented, five-fingered mechanical hands. Construction, joints, strength and sensors: **TBD.**
+
+### Head and face
+
+- A metallic head with warm amber-gold glowing eyes, and a cap and welding goggles that sit on it, as in the stills. How the head, face, eyes and glow are built: **TBD.**
+
+### Power
+
+- Source, storage, runtime and charging: **TBD.**
+
+### Compute and sensors
+
+- Onboard compute and sensors: **TBD.**
+
+The LOVE SPAM torpedo is a separate signature build in the same art folder, not a part of this body. Whether a physical torpedo is built, and when, is **TBD.**
+
+## Toolchain
+
+The shared list is in the [build index](README.md#shared-toolchain). [FreeCAD](https://www.freecad.org/) and [Blender](https://www.blender.org/), plus finite element analysis, are the tools the Proprietor named. The [Part](https://wiki.freecad.org/Part_Workbench), [Assembly](https://wiki.freecad.org/Assembly_Workbench) and [FEM](https://wiki.freecad.org/FEM_Workbench) workbenches, with [CalculiX](https://www.calculix.de/), are the proposed default; see the index.
+
+## Planned file layout
+
+Once modeling starts (not started):
+
+```
+docs/build/the-boss/cad/
+docs/build/the-boss/blender/
+docs/build/the-boss/fea/
+```
+
+## License
+
+The Boss's art, including the LOVE SPAM torpedo stills, is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Credit line for this character alone: "The Boss and the LOVE SPAM torpedo, Intense Finance." The license for this page and for later model files is the Proprietor's call. **TBD.**
+
+## Decisions needed from the Proprietor
+
+- Physical height and scale, and whether to add a Boss proportions sheet to the repository.
+- Materials, joints, hands, head, power, compute and sensors.
+- Whether the cap, goggles, apron, belt, key and coat are part of this build.
+- Whether the LOVE SPAM torpedo is in scope, and when.
+- Budget and timeline.
+- License for this page and for the model files.
+
+## Revision log
+
+- 11/28/2026 — First draft.
+- 11/28/2026, later the same evening — Toolchain wording updated: named workbenches and CalculiX marked as the proposed default.

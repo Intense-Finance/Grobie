@@ -19,7 +19,7 @@ The hero portrait at the top of the [README](../README.md) is that earlier still
 
 ## Physical build
 
-The plan for Grobie to become a physical being, using the proportions master above as the body reference, is recorded in the [Physical build section of CREW.md](CREW.md#physical-build). Status as of 28 November 2026, 6:42 PM CST: plans have not started; materials, size, motors, cost and timeline are open decisions for the Proprietor.
+The plan for Grobie to become a physical being, using the proportions master above as the body reference, is recorded in the [Physical build section of CREW.md](CREW.md#physical-build). Status as of 28 November 2026, 7:05 PM CST: build documents have started in [`docs/build/`](build/README.md); materials, size, motors, cost and timeline are open decisions for the Proprietor.
 
 ## Packs
 
