@@ -23,11 +23,11 @@ The full-body still matches that description: a short, broad metallic figure in 
 
 ## Proportions
 
-There is no Boss proportions sheet in the repository, and the stills have no measurement marks. The crew page and the art agree that this figure is stocky and compact, shorter and broader than Grobie on purpose, with relatively short legs and a large head compared with Grobie's slim lock. **Real height and scale are TBD.** A Boss proportions sheet is listed under Decisions needed.
+There is no Boss proportions sheet in the repository, and the stills have no measurement marks. The crew page and the art agree that this figure is stocky and compact, shorter and broader than Grobie on purpose, with relatively short legs and a large head compared with Grobie's slim lock. On 11/28/2026, at 9:29 PM CST, the Proprietor set the physical height: The Boss will be 6' 2", matching Admiral Sir Grobie. The published art still shows a shorter, stocky figure; that art is unchanged. Other scale questions, and whether to add a Boss proportions sheet, remain under Decisions needed.
 
 ## v2 Must Have Upgrades
 
-The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Boss will be taller to match Grobie's height (Grobie's height: **TBD**). See [Admiral Sir Grobie's build page](grobie.md#proportions). The published art still shows a stocky, compact figure, shorter than Grobie; that art is unchanged. This upgrade is for the physical build. The actual height number stays **TBD** until Grobie's physical height is decided.
+The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Boss will be taller to match Grobie's height. On 11/28/2026, at 9:29 PM CST, the Proprietor set that height: Admiral Sir Grobie and The Boss will be 6' 2". See [Admiral Sir Grobie's build page](grobie.md#proportions). The published art still shows a stocky, compact figure, shorter than Grobie; that art is unchanged. This upgrade is for the physical build.
 
 ## Body plan
 
@@ -35,7 +35,7 @@ Each item is an open question. Notes below come from the published look and add 
 
 ### Frame
 
-- A short, broad humanoid workshop-automaton frame, as in the full-body still: construction and materials **TBD.**
+- A broad, stocky humanoid workshop-automaton frame, as in the full-body still, at the 6' 2" physical height: construction and materials **TBD.**
 - Whether the cap, goggles, coat, apron, belt, key and boots are worn accessories, or part of the body: **TBD.**
 - The furnace glow at the neck seams is a look to match, not a decision about a real furnace. How that glow is made: **TBD.**
 
@@ -83,7 +83,7 @@ The Boss's art, including the LOVE SPAM torpedo stills, is [CC BY 4.0](../../cha
 
 ## Decisions needed from the Proprietor
 
-- Physical height: taller, to match Grobie's height (Grobie's height: TBD). Scale, and whether to add a Boss proportions sheet to the repository.
+- Physical height: 6' 2", matching Admiral Sir Grobie (the Proprietor, 11/28/2026, 9:29 PM CST). Other scale details, and whether to add a Boss proportions sheet to the repository.
 - Materials, joints, hands, head, power, compute and sensors.
 - Whether the cap, goggles, apron, belt, key and coat are part of this build.
 - Whether the LOVE SPAM torpedo is in scope, and when.
@@ -94,4 +94,5 @@ The Boss's art, including the LOVE SPAM torpedo stills, is [CC BY 4.0](../../cha
 
 - 11/28/2026 — First draft.
 - 11/28/2026, later the same evening — Toolchain wording updated: named workbenches and CalculiX marked as the proposed default.
-- 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Boss will be taller to match Grobie's height (Grobie's height: TBD).
+- 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Boss will be taller to match Grobie's height (Grobie's height was then TBD).
+- 11/28/2026, 9:29 PM CST — Physical height set at 6' 2", matching Admiral Sir Grobie, by the Proprietor.

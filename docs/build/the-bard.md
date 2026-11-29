@@ -20,7 +20,7 @@ The sheet shows front, three-quarter and rear full-body views, plus a head-and-s
 
 ## Proportions
 
-There is no Bard proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a lean adult human figure, slimmer than The Boss as drawn. **Do not borrow Grobie's art-lock numbers.** Real height and scale are **TBD.** A Bard proportions sheet is listed under Decisions needed.
+There is no Bard proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a lean adult human figure, slimmer than The Boss as drawn. **Do not borrow Grobie's art-lock numbers, and do not invent a height number.** On 11/28/2026, at 9:29 PM CST, the Proprietor said The Bard and The Auditor stay the same proportionally. A measured height has not been decided. A Bard proportions sheet is listed under Decisions needed.
 
 ## v2 Must Have Upgrades
 
@@ -77,7 +77,7 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 
 ## Decisions needed from the Proprietor
 
-- Physical height and scale, and whether to add a Bard proportions sheet to the repository.
+- The Bard stays the same proportionally (the Proprietor, 11/28/2026, 9:29 PM CST). No height number has been decided. Whether to add a Bard proportions sheet to the repository remains open.
 - Materials, joints, hands, head, power, compute and sensors.
 - How to make The Bard more obviously robot, only a little, while keeping his human, attractive look (the Proprietor's words: "keep him human sexy"). Specifics are TBD.
 - Whether the tricorn, spectacles, quill, ledger and coat are part of this build.
@@ -91,4 +91,5 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 - 11/28/2026, later the same evening — Narrowed the IntenseWebs line to the one recorded, unpublished story in the Physical build section of CREW.md.
 - 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." Specifics are TBD.
 - 11/28/2026, 8:42 PM CST — Removed an uncited nickname, per the Proprietor.
+- 11/28/2026, 9:29 PM CST — The Bard stays the same proportionally. No height number invented.
 

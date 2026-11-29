@@ -1,6 +1,6 @@
 # Physical build
 
-These pages start the physical build plans for the five working bots. They are a first draft, dated 11/28/2026, revised the same evening after the Proprietor named the five. There are no CAD models and no analysis yet. Size, materials, budget and timeline are open decisions for the Proprietor. Nothing here invents a number or a part that has not been decided.
+These pages start the physical build plans for the five working bots. They are a first draft, dated 11/28/2026, revised the same evening after the Proprietor named the five, and again at 9:29 PM CST. There are no CAD models and no analysis yet. Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers are invented for them. Materials, budget, timeline, and other size details remain open decisions for the Proprietor. Nothing here invents a number or a part that has not been decided.
 
 The [Physical build section of CREW.md](../CREW.md#physical-build) records the goal and the standing orders. This folder is the start of the plans that section said had not yet begun.
 
@@ -48,7 +48,7 @@ No models have been started.
 
 - One page per character, same sections in the same order.
 - Relative links point at files that already exist in this repository. Earlier Grobie stills in [`character/`](../../character/) are not canonical for new work; use the [v2 kit](../../character/v2-video-kit/).
-- Qualities of the art may be described. Real height, scale, materials, motors, sensors, cost and timeline stay **TBD** until the Proprietor decides them. No prices and no invented specifications.
+- Qualities of the art may be described. Admiral Sir Grobie and The Boss are 6' 2" tall (the Proprietor, 11/28/2026, 9:29 PM CST). The Bard and The Auditor stay the same proportionally; do not invent height numbers for them. Other scale details, materials, motors, sensors, cost and timeline stay **TBD** until the Proprietor decides them. No prices and no invented specifications.
 - Call the owner "the Proprietor." Keep the work PG-13.
 - Dates are MM/DD/YYYY. Times are CST when a clock time is given.
 - These pages are meant to live under `docs/build/` in the Grobie repository. They contain no internal machine paths and no secrets.
@@ -67,7 +67,7 @@ docs/build/<name>/fea/       FEM and CalculiX work
 
 ## License
 
-Grobie's character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). The crew art for The Bard, The Boss, The Purser and the Proprietor light figure is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). The Auditor has no art yet. The license for these build pages, and for any CAD, Blender or analysis files that follow, is the Proprietor's call: CC0 like the kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.** The current [license map](../../LICENSES.md) lists `docs/` as CC0 1.0 Universal. If these pages are added under `docs/build/` without a new decision, they would fall under that map until the Proprietor says otherwise. Model files are not covered by that row yet.
+Grobie's character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). The crew art for The Bard, The Boss, The Purser and the Proprietor light figure is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). The final crew picture, which includes The Auditor, is also [CC BY 4.0](../art/README.md). The license for these build pages, and for any CAD, Blender or analysis files that follow, is the Proprietor's call: CC0 like the kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.** The current [license map](../../LICENSES.md) lists `docs/` as CC0 1.0 Universal, except `docs/art/`, which is CC BY 4.0. If these pages are added under `docs/build/` without a new decision, they would fall under that map until the Proprietor says otherwise. Model files are not covered by that row yet.
 
 The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either of those releases. See [LICENSES.md](../../LICENSES.md).
 
@@ -79,23 +79,25 @@ The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either
 | [the-bard.md](the-bard.md) | The Bard | First draft, 11/28/2026. Built right after Grobie, with The Boss. |
 | [the-boss.md](the-boss.md) | The Boss | First draft, 11/28/2026. Built right after Grobie, with The Bard. |
 | [the-purser.md](the-purser.md) | The Purser | First draft, 11/28/2026. Build order TBD. |
-| [the-auditor.md](the-auditor.md) | The Auditor | First draft, 11/28/2026, revised 6:54 PM CST the same day as a full build doc. Look, art and physical form TBD. Build order TBD. |
+| [the-auditor.md](the-auditor.md) | The Auditor | First draft, 11/28/2026, revised 6:54 PM CST the same day as a full build doc. Look recorded from the final crew picture, 9:29 PM CST. Build order TBD. |
 
 ## v2 Must Have Upgrades
 
 The Proprietor, 11/28/2026, 8:39 PM CST, named two v2 Must Have Upgrades:
 
-1. [The Boss](the-boss.md) will be taller to match Grobie's height (Grobie's height: **TBD**).
+1. [The Boss](the-boss.md) will be taller to match Grobie's height. On 11/28/2026, at 9:29 PM CST, the Proprietor set that height at 6' 2" for Admiral Sir Grobie and The Boss.
 2. [The Bard](the-bard.md) will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy."
+
+At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor stay the same proportionally. No height numbers have been decided for them.
 
 ## Decisions needed from the Proprietor
 
-- Size and scale of each body, including whether Grobie's physical height should match the published art-lock notes in the [character bible](../../character/CHARACTER-BIBLE.md). The Boss's physical height will match Grobie's height (Grobie's height: TBD).
+- Physical height for Admiral Sir Grobie and The Boss is 6' 2" (the Proprietor, 11/28/2026, 9:29 PM CST). The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them. Other size and scale details, including The Purser's scale, remain open.
 - How to make The Bard more obviously robot, only a little, while keeping his human, attractive look (the Proprietor's words: "keep him human sexy"). Specifics are TBD.
 - Materials, motors, power, compute and sensors.
 - Budget and timeline.
 - License for these pages and for the model files.
-- Look, art, mascot and colors for The Auditor. There is no art yet.
+- A separate character sheet for The Auditor, if one is wanted. The look is recorded from the [final crew picture](../art/crew-v3b.jpg).
 - Build order for The Purser and The Auditor after Grobie, The Boss and The Bard.
 
 ## Related
@@ -104,10 +106,12 @@ The Proprietor, 11/28/2026, 8:39 PM CST, named two v2 Must Have Upgrades:
 - [CHARACTER.md](../CHARACTER.md) — Grobie kit guide
 - [character/CHARACTER-BIBLE.md](../../character/CHARACTER-BIBLE.md) — Grobie design rules
 - [character/crew/](../../character/crew/) — crew art and license
+- [docs/art/](../art/README.md) — final crew picture
 
 ## Revision log
 
 - 11/28/2026 — First draft. Plans started; no models, no analysis.
 - 11/28/2026, 6:54 PM CST — The Proprietor confirmed the five working bots ("#1. No" / "The 5 bots"): Grobie, The Bard, The Boss, The Purser and The Auditor. The Auditor's page is a full build doc. The Proprietor light-figure page was moved out of this folder. The light figure remains a character in the music video, not one of the 5 bots.
 - 11/28/2026, later the same evening — Source-check and Bard-review fixes: video mention sourced to the crew page only; CalculiX and named workbenches marked as the proposed default; current `docs/` CC0 map noted, license still TBD.
-- 11/28/2026, 8:39 PM CST — v2 Must Have Upgrades: The Boss will be taller to match Grobie's height (Grobie's height: TBD); The Bard will be more obviously robot, only a little, while keeping his human, attractive look.
+- 11/28/2026, 8:39 PM CST — v2 Must Have Upgrades: The Boss will be taller to match Grobie's height (Grobie's height was then TBD); The Bard will be more obviously robot, only a little, while keeping his human, attractive look.
+- 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" for Admiral Sir Grobie and The Boss. The Bard and The Auditor stay the same proportionally. The Auditor's look and the final crew picture recorded.
