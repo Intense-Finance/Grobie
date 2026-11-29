@@ -29,6 +29,7 @@ Read more in [`docs/STORY.md`](docs/STORY.md). Tools, character, videos, and cre
 ## What's in this repository
 
 - **Character kit (CC0 1.0)** — Master Character Sheet v2, six canonical locks plus 4K PNG masters, earlier stills, `character.json`, `PROMPT.txt`, approved voice clips (WAV and MP3), and the WARP978 v2 lyrics and cue sheet. Paths in `character.json` are relative to the root of this repository and match the live site.
+- **Crew art (CC BY 4.0)** — [`character/crew/`](character/crew/): The Bard, The Boss with the LOVE SPAM torpedo, The Purser and the Proprietor light figure. Characters are documented in [`docs/CREW.md`](docs/CREW.md).
 - **Tools** — `grobie-voice` (GNU GPLv3), `grobie-image` (GNU GPLv3), `build_character_sheet_v2.py` (GNU GPLv3), and `grobie-mv` (MIT), including `assemble_mv.py`, the Director's Cut assembler `assemble_dc_v2.py`, and `lipsync_mouthmask_v4.py`.
 - **Videos (Release assets, not in git)** — the approved masters of *Fun, Fun, Fun* (3:44) and *Fun, Fun, Fun (The Director's Cut)* (4:12). They are too large for a normal git tree. Checksums live in [`videos/`](videos/).
 

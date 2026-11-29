@@ -55,6 +55,21 @@ Environment:
 
 - `GROBIE_PYTHON` — Python interpreter (otherwise `./venv/bin/python` or `python3`)
 
+## WARP978 audio build, QA and lip-sync scripts (added in 1.0.1)
+
+MIT, same as the rest of grobie-mv. They are the scripts behind the WARP978 song and the crystal-face mouth sync. They are tied to that one song and are not a general engine; the Offline CPU Song & Mastering Engine is still planned.
+
+| Script | What it does |
+|---|---|
+| `build_warp978_audio.py` | One-command build of the 3:44 WARP978 master: FluidSynth with the MIT-licensed FluidR3_GM soundfont, Kokoro-82M vocals through `grobie-voice`, mastering to -14 LUFS. No reference recordings and no sampled music. |
+| `build_warp978_extended.py` | The 4:12 Extended Director's Cut build, derived from the first script. |
+| `qa_warp978_audio.py`, `qa_warp978_extended.py` | Objective checks: duration, loudness and true peak, section levels, silence detection and a speech-to-text pass. |
+| `lipsync_cues.py` | Frame-accurate viseme timeline from Rhubarb Lip Sync (MIT) cues and vocal level. |
+| `lipsync_crystal.py` | Mouth sync that warps the real pixels of the lower lip and jaw, with no generative model. |
+| `lipsync_mouthmask.py` | Earlier rigid-face mouth-mask sync; `lipsync_mouthmask_v4.py` is the current one. |
+
+Paths are never hard-coded. `WARP978_OUT` sets the output folder (default `./warp978-out`), `GROBIE_VOICE_DIR` points at the `grobie-voice` folder (default `../grobie-voice`), and `GROBIE_WHISPER_HOME` points at the speech-to-text model folder for the QA scripts. These scripts have not been re-run outside the machine they were written on, so treat a first run as a test.
+
 ## Portable dry-run
 
 `test_assemble_mv.py` builds synthetic clips and, if you do not pass a master, a short tone and 120 BPM beat grid, then assembles 720p and 1080p proofs.
