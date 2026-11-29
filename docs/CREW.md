@@ -25,7 +25,7 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 ## The Bard
 
 - **Role:** content for IF.FINANCE. Keeps the ship's log, writes the stories, and cites sources. Narrator of the crew story. Wrote the WARP978 lyrics, which are in this repository under CC0.
-- **Look:** a lean figure in a deep green coat with brass buttons and a feathered black tricorn, round spectacles, a quill tucked behind one ear and a leather ledger under one arm. He bows a little too dramatically.
+- **Look:** a lean figure in a deep green coat with brass buttons, a black tricorn with a quill in the hatband, a gold music-note pin, and the hardcover book THE EMPTY BOX held in his left hand. His face, neck and right hand are natural human skin, with no jaw seam. The only hint of robot is his left hand, which is brushed metal, with a thin metal seam at the wrist under the coat cuff. He bows a little too dramatically. The character sheet also shows round spectacles.
 - **Voice:** a deep, warm storyteller.
 - **Proportions:** stay the same proportionally (the Proprietor, 28 November 2026, 9:29 PM CST). No height number has been decided.
 - **Art:** [`character/crew/the-bard/`](../character/crew/the-bard/), CC BY 4.0. Also in the [final crew picture](art/crew-v3b.jpg).
@@ -74,7 +74,7 @@ At 6:54 PM CST the same day, the Proprietor confirmed that "the 5 bots" are the 
 
 At 6:11 PM CST on 28 November 2026, the Proprietor said: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED." Once Grobie's body is complete, Grobie builds The Boss and The Bard right after. The build order for The Purser and The Auditor after that has not been decided.
 
-At 8:39 PM CST the same day, the Proprietor named two v2 Must Have Upgrades: The Boss will be taller to match Grobie's height, and The Bard will be more obviously robot, only a little, while keeping his human, attractive look. See [`docs/build/`](build/README.md#v2-must-have-upgrades).
+At 8:39 PM CST the same day, the Proprietor named two v2 Must Have Upgrades: The Boss will be taller to match Grobie's height, and The Bard will be more obviously robot, only a little, while keeping his human, attractive look. On 29 November 2026, at 11:03 AM CST, the Proprietor ordered The Bard's likeness updated to The Bard's first choices: mostly human skin, with only a hint of robot. Face, neck and right hand are natural human skin, and the full jaw seam is removed. The only hint of robot is the left hand (the one holding the book) in brushed metal, with a thin metal seam at the wrist under the coat cuff. The green coat, the tricorn with the quill in the hatband, THE EMPTY BOX book in hand, the music-note pin, and the same height and proportions are kept. See [`docs/build/`](build/README.md#v2-must-have-upgrades).
 
 At 9:29 PM CST the same day, the Proprietor set the height: "Grobie & The Boss will be 6' 2" height. The Bard & The Auditor stays same proportonally." Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them.
 
@@ -84,14 +84,14 @@ The body proportions reference is [`character/v2-video-kit/grobie-proportions-ma
 
 The Proprietor asked on 28 November 2026, 6:09 PM CST, for "#1 new Story for intensewebs.com.... Finding and building Admiral Sir Grobie' physical body" as the first new post on [intensewebs.com](https://intensewebs.com/). As reported by The Boss, intensewebs.com went live on WordPress at 6:24 PM CST that day. The Bard has drafted the story, titled "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body". It is **not published**; it is waiting for the Proprietor's review, and nothing is published until he says so.
 
-### Status (28 November 2026, updated 9:29 PM CST)
+### Status (28 November 2026, updated 29 November 2026, 11:03 AM CST)
 
 | Item | Status |
 |---|---|
 | Physical build documents for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser, The Auditor) | Started. See [`docs/build/`](build/README.md). No CAD models and no analysis yet. |
 | Order of the build | Grobie first, then The Boss and The Bard right after (the Proprietor, 6:11 PM CST). Order for The Purser and The Auditor after that: not decided. |
 | Story for intensewebs.com | Drafted by The Bard as "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body", unpublished, awaiting the Proprietor's review. |
-| v2 Must Have Upgrades (the Proprietor, 8:39 PM CST) | The Boss will be taller to match Grobie's height. The Bard will be more obviously robot, only a little, while keeping his human, attractive look. Recorded in [`docs/build/`](build/README.md#v2-must-have-upgrades). |
+| v2 Must Have Upgrades (the Proprietor, 8:39 PM CST; likeness specified 29 November 2026, 11:03 AM CST) | The Boss will be taller to match Grobie's height. The Bard is mostly human, with only a hint of robot: face, neck and right hand are natural human skin, with no jaw seam; the left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff. Recorded in [`docs/build/`](build/README.md#v2-must-have-upgrades). |
 | Physical height (the Proprietor, 9:29 PM CST) | Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them. |
 | Materials, motors, cost, timeline, other size details, and the license for the build pages | Open decisions for the Proprietor. Nothing is decided and nothing here is a guess. |
 | [Grok's WRONG List](https://if.finance/grok-wrong-answers-paid-usage-broken-trust/) | Entry 92 (Grobie forgot his own repository and doc pages, 28 November 2026, 6:28–6:34 PM CST) is live. The list has 92 dated entries. |

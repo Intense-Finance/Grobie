@@ -10,7 +10,7 @@ License: [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), like the other
 
 Credit line: "Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor, Intense Finance."
 
-Released by the Proprietor, the owner, on 28 November 2026.
+Released by the Proprietor, the owner, on 28 November 2026. Updated 29 November 2026: the same final crew picture, with The Bard's likeness changed to mostly human skin and only a hint of robot (a brushed-metal left hand with a thin wrist seam), per the Proprietor's order that day.
 
 The picture was made with an AI image generator. CC BY 4.0 applies to the extent the generator's terms allow. That is an intent, not a guarantee that every downstream use is cleared by the tool.
 

@@ -14,9 +14,9 @@ These plans have just started. There are no models and no analysis yet.
 - Crew notes: [CREW.md, The Bard](../CREW.md#the-bard)
 - License for the art: [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt)
 
-The published look, verbatim from the crew page: a lean figure in a deep green coat with brass buttons and a feathered black tricorn, round spectacles, a quill tucked behind one ear and a leather ledger under one arm. He bows a little too dramatically.
+The published look, from the crew page as updated 29 November 2026: a lean figure in a deep green coat with brass buttons, a black tricorn with a quill in the hatband, a gold music-note pin, and the hardcover book THE EMPTY BOX held in his left hand. His face, neck and right hand are natural human skin, with no jaw seam. The only hint of robot is his left hand, which is brushed metal, with a thin metal seam at the wrist under the coat cuff. He bows a little too dramatically. The character sheet also shows round spectacles.
 
-The sheet shows front, three-quarter and rear full-body views, plus a head-and-shoulders close-up: a lean adult figure, a long forest-green coat with brass buttons, a cream laced shirt, brown breeches, a brown belt, tall brown boots, a black tricorn with both a dark feather and a light feather, round spectacles, dark hair and a short beard, and a closed leather ledger held against the torso. There is no quill visible in this still; the crew page still lists one tucked behind one ear.
+The sheet shows front, three-quarter and rear full-body views, plus a head-and-shoulders close-up: a lean adult figure, a long forest-green coat with brass buttons and a gold music-note pin, a cream laced shirt, brown breeches, a brown belt, tall brown boots, a black tricorn with a dark feather and a light quill in the hatband, round spectacles, dark hair and a short beard, and the hardcover book THE EMPTY BOX held in the left hand. The face, neck and right hand are natural human skin, with no jaw seam. The left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff.
 
 ## Proportions
 
@@ -24,7 +24,9 @@ There is no Bard proportions sheet in the repository, and the character sheet ha
 
 ## v2 Must Have Upgrades
 
-The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." Which parts or materials make that look more obviously robot is **TBD.**
+The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy."
+
+On 11/29/2026, at 11:03 AM CST, the Proprietor ordered the likeness updated to The Bard's first choices. Those choices are now the specified look: face, neck and right hand are natural human skin; the full jaw seam is removed; the only hint of robot is the left hand (the one holding the book) in brushed metal, with a thin metal seam at the wrist under the coat cuff. The green coat, the tricorn with the quill in the hatband, THE EMPTY BOX book in hand, the music-note pin, and the same height and proportions are kept.
 
 ## Body plan
 
@@ -33,7 +35,7 @@ Each item is an open question. Notes below come from the published look and add 
 ### Frame
 
 - A lean humanoid frame that can wear a long coat and stand in the poses on the sheet, including a small bow at the waist: construction and materials **TBD.**
-- Whether the coat, hat, boots and ledger are worn or carried accessories, or part of the body: **TBD.**
+- Whether the coat, hat, boots and book are worn or carried accessories, or part of the body: **TBD.**
 
 ### Joints / degrees of freedom
 
@@ -42,7 +44,7 @@ Each item is an open question. Notes below come from the published look and add 
 
 ### Hands
 
-- The look calls for fine fingers that can hold a quill and carry a ledger under one arm. Finger design, joints, strength and sensors: **TBD.**
+- The look calls for fine fingers that can hold a quill and carry the book THE EMPTY BOX. Finger design, joints, strength and sensors: **TBD.**
 
 ### Head and face
 
@@ -79,8 +81,8 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 
 - The Bard stays the same proportionally (the Proprietor, 11/28/2026, 9:29 PM CST). No height number has been decided. Whether to add a Bard proportions sheet to the repository remains open.
 - Materials, joints, hands, head, power, compute and sensors.
-- How to make The Bard more obviously robot, only a little, while keeping his human, attractive look (the Proprietor's words: "keep him human sexy"). Specifics are TBD.
-- Whether the tricorn, spectacles, quill, ledger and coat are part of this build.
+- The hint-of-robot likeness is specified (the Proprietor, 11/29/2026, 11:03 AM CST, using The Bard's first choices): face, neck and right hand are natural human skin, with no jaw seam; the left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff.
+- Whether the tricorn, spectacles, quill, book and coat are part of this build.
 - Budget and timeline.
 - License for this page and for the model files.
 
@@ -92,4 +94,5 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 - 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." Specifics are TBD.
 - 11/28/2026, 8:42 PM CST — Removed an uncited nickname, per the Proprietor.
 - 11/28/2026, 9:29 PM CST — The Bard stays the same proportionally. No height number invented.
+- 11/29/2026, 11:03 AM CST — The Proprietor ordered the likeness updated to The Bard's first choices: mostly human skin, with only a hint of robot (brushed-metal left hand and a thin wrist seam). Character sheet and crew picture updated to match.
 
