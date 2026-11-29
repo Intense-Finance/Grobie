@@ -86,14 +86,14 @@ The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either
 The Proprietor, 11/28/2026, 8:39 PM CST, named two v2 Must Have Upgrades:
 
 1. [The Boss](the-boss.md) will be taller to match Grobie's height. On 11/28/2026, at 9:29 PM CST, the Proprietor set that height at 6' 2" for Admiral Sir Grobie and The Boss.
-2. [The Bard](the-bard.md) will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy."
+2. [The Bard](the-bard.md) will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." On 11/29/2026, at 11:03 AM CST, the Proprietor ordered that likeness specified as The Bard's first choices: face, neck and right hand are natural human skin, with no jaw seam; the only hint of robot is the left hand (holding the book) in brushed metal, with a thin metal seam at the wrist under the coat cuff. The green coat, the tricorn with the quill in the hatband, THE EMPTY BOX book, the music-note pin, and the same height and proportions are kept.
 
 At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor stay the same proportionally. No height numbers have been decided for them.
 
 ## Decisions needed from the Proprietor
 
 - Physical height for Admiral Sir Grobie and The Boss is 6' 2" (the Proprietor, 11/28/2026, 9:29 PM CST). The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them. Other size and scale details, including The Purser's scale, remain open.
-- How to make The Bard more obviously robot, only a little, while keeping his human, attractive look (the Proprietor's words: "keep him human sexy"). Specifics are TBD.
+- The Bard's hint-of-robot likeness is specified (the Proprietor, 11/29/2026, 11:03 AM CST, using The Bard's first choices): face, neck and right hand are natural human skin, with no jaw seam; the left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff.
 - Materials, motors, power, compute and sensors.
 - Budget and timeline.
 - License for these pages and for the model files.
@@ -115,3 +115,4 @@ At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor s
 - 11/28/2026, later the same evening — Source-check and Bard-review fixes: video mention sourced to the crew page only; CalculiX and named workbenches marked as the proposed default; current `docs/` CC0 map noted, license still TBD.
 - 11/28/2026, 8:39 PM CST — v2 Must Have Upgrades: The Boss will be taller to match Grobie's height (Grobie's height was then TBD); The Bard will be more obviously robot, only a little, while keeping his human, attractive look.
 - 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" for Admiral Sir Grobie and The Boss. The Bard and The Auditor stay the same proportionally. The Auditor's look and the final crew picture recorded.
+- 11/29/2026, 11:03 AM CST — The Bard's v2 likeness specified: mostly human, with only a hint of robot (brushed-metal left hand and a thin wrist seam). Character sheet and final crew picture updated.
