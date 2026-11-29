@@ -61,7 +61,16 @@ Plans have not started yet. This page does not give materials, size, cost or a t
 
 The body proportions reference is [`character/v2-video-kit/grobie-proportions-master-v1.jpg`](../character/v2-video-kit/grobie-proportions-master-v1.jpg).
 
-The story "Finding and building Admiral Sir Grobie's physical body" is planned as the first new post on [intensewebs.com](https://intensewebs.com/).
+The Proprietor asked on 28 November 2026, 6:09 PM CST, for "#1 new Story for intensewebs.com.... Finding and building Admiral Sir Grobie' physical body" as the first new post on [intensewebs.com](https://intensewebs.com/). As reported by The Boss, intensewebs.com went live on WordPress at 6:24 PM CST that day. The Bard has drafted the story, titled "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body". It is **not published**; it is waiting for the Proprietor's review, and nothing is published until he says so.
+
+### Status (28 November 2026, 6:42 PM CST)
+
+| Item | Status |
+|---|---|
+| Physical build plans for the five bots (FreeCAD, Blender, Finite Element Analysis) | Not started. No models, no analysis. |
+| Order of the build | Grobie first, then The Boss and The Bard right after (the Proprietor, 6:11 PM CST). |
+| Story for intensewebs.com | Drafted by The Bard, unpublished, awaiting the Proprietor's review. |
+| Materials, size, motors, cost, timeline | Open decisions for the Proprietor. Nothing is decided and nothing here is a guess. |
 
 ## Art and license status
 
