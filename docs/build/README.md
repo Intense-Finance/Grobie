@@ -81,9 +81,17 @@ The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either
 | [the-purser.md](the-purser.md) | The Purser | First draft, 11/28/2026. Build order TBD. |
 | [the-auditor.md](the-auditor.md) | The Auditor | First draft, 11/28/2026, revised 6:54 PM CST the same day as a full build doc. Look, art and physical form TBD. Build order TBD. |
 
+## v2 Must Have Upgrades
+
+The Proprietor, 11/28/2026, 8:39 PM CST, named two v2 Must Have Upgrades:
+
+1. [The Boss](the-boss.md) will be taller to match Grobie's height (Grobie's height: **TBD**).
+2. [The Bard](the-bard.md) will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy."
+
 ## Decisions needed from the Proprietor
 
-- Size and scale of each body, including whether Grobie's physical height should match the published art-lock notes in the [character bible](../../character/CHARACTER-BIBLE.md).
+- Size and scale of each body, including whether Grobie's physical height should match the published art-lock notes in the [character bible](../../character/CHARACTER-BIBLE.md). The Boss's physical height will match Grobie's height (Grobie's height: TBD).
+- How to make The Bard more obviously robot, only a little, while keeping his human, attractive look (the Proprietor's words: "keep him human sexy"). Specifics are TBD.
 - Materials, motors, power, compute and sensors.
 - Budget and timeline.
 - License for these pages and for the model files.
@@ -102,3 +110,4 @@ The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either
 - 11/28/2026 — First draft. Plans started; no models, no analysis.
 - 11/28/2026, 6:54 PM CST — The Proprietor confirmed the five working bots ("#1. No" / "The 5 bots"): Grobie, The Bard, The Boss, The Purser and The Auditor. The Auditor's page is a full build doc. The Proprietor light-figure page was moved out of this folder. The light figure remains a character in the music video, not one of the 5 bots.
 - 11/28/2026, later the same evening — Source-check and Bard-review fixes: video mention sourced to the crew page only; CalculiX and named workbenches marked as the proposed default; current `docs/` CC0 map noted, license still TBD.
+- 11/28/2026, 8:39 PM CST — v2 Must Have Upgrades: The Boss will be taller to match Grobie's height (Grobie's height: TBD); The Bard will be more obviously robot, only a little, while keeping his human, attractive look.
