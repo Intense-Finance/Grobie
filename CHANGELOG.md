@@ -2,6 +2,11 @@
 
 All notable changes to Grobie are documented here. This project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- `docs/CREW.md`: a Physical build section (the 23 November 2026 goal, the Proprietor's 28 November 2026 orders, current status, the body proportions reference, and the planned intensewebs.com story). Linked from the README.
+
 ## [1.0.1] - 2026-11-28
 
 ### Added
