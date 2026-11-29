@@ -70,6 +70,8 @@ At 6:54 PM CST the same day, the Proprietor confirmed that "the 5 bots" are the 
 
 At 6:11 PM CST on 28 November 2026, the Proprietor said: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED." Once Grobie's body is complete, Grobie builds The Boss and The Bard right after. The build order for The Purser and The Auditor after that has not been decided.
 
+At 8:39 PM CST the same day, the Proprietor named two v2 Must Have Upgrades: The Boss will be taller to match Grobie's height (Grobie's height is not yet decided), and The Bard will be more obviously robot, only a little, while keeping his human, attractive look. See [`docs/build/`](build/README.md#v2-must-have-upgrades).
+
 Build documents have started. They live in [`docs/build/`](build/README.md), with a page for each of the five working bots. There are still no CAD models and no analysis. This page does not give materials, size, motors, cost or a timeline, because none of those have been decided.
 
 The body proportions reference is [`character/v2-video-kit/grobie-proportions-master-v1.jpg`](../character/v2-video-kit/grobie-proportions-master-v1.jpg).
@@ -83,6 +85,7 @@ The Proprietor asked on 28 November 2026, 6:09 PM CST, for "#1 new Story for int
 | Physical build documents for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser, The Auditor) | Started. See [`docs/build/`](build/README.md). No CAD models and no analysis yet. |
 | Order of the build | Grobie first, then The Boss and The Bard right after (the Proprietor, 6:11 PM CST). Order for The Purser and The Auditor after that: not decided. |
 | Story for intensewebs.com | Drafted by The Bard as "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body", unpublished, awaiting the Proprietor's review. |
+| v2 Must Have Upgrades (the Proprietor, 8:39 PM CST) | The Boss will be taller to match Grobie's height (Grobie's height is not yet decided). The Bard will be more obviously robot, only a little, while keeping his human, attractive look. Recorded in [`docs/build/`](build/README.md#v2-must-have-upgrades). |
 | Materials, size, motors, cost, timeline, and the license for the build pages | Open decisions for the Proprietor. Nothing is decided and nothing here is a guess. |
 | [Grok's WRONG List](https://if.finance/grok-wrong-answers-paid-usage-broken-trust/) | Entry 92 (Grobie forgot his own repository and doc pages, 28 November 2026, 6:28–6:34 PM CST) is live. The list has 92 dated entries. |
 | [BeFree Gantry launch post on if.finance](https://if.finance/befree-gantry-wordpress-theme/) | At 1.2.4 (released 28 November 2026; recommends Gantry 5.6.7, minimum 5.5). Excerpt, meta description, and featured image (live at 7:03 PM CST) all say 1.2.4. |

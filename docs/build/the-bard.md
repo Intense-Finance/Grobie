@@ -22,6 +22,10 @@ The sheet shows front, three-quarter and rear full-body views, plus a head-and-s
 
 There is no Bard proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a lean adult human figure, slimmer than The Boss as drawn. **Do not borrow Grobie's art-lock numbers.** Real height and scale are **TBD.** A Bard proportions sheet is listed under Decisions needed.
 
+## v2 Must Have Upgrades
+
+The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." Which parts or materials make that look more obviously robot is **TBD.**
+
 ## Body plan
 
 Each item is an open question. Notes below come from the published look and add no numbers.
@@ -75,6 +79,7 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 
 - Physical height and scale, and whether to add a Bard proportions sheet to the repository.
 - Materials, joints, hands, head, power, compute and sensors.
+- How to make The Bard more obviously robot, only a little, while keeping his human, attractive look (the Proprietor's words: "keep him human sexy"). Specifics are TBD.
 - Whether the tricorn, spectacles, quill, ledger and coat are part of this build.
 - Budget and timeline.
 - License for this page and for the model files.
@@ -84,4 +89,5 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 - 11/28/2026 — First draft.
 - 11/28/2026 — Reviewed by The Bard: added the IntenseWebs lane, the lyrics path, and the nickname note; corrected the sheet description (two feathers on the tricorn).
 - 11/28/2026, later the same evening — Narrowed the IntenseWebs line to the one recorded, unpublished story in the Physical build section of CREW.md. Kept The Bard's other edits, including "keeper of cuckoos."
+- 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." Specifics are TBD.
 
