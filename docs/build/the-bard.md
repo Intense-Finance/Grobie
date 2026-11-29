@@ -2,7 +2,7 @@
 
 ## Purpose and build order
 
-The Bard's lane is content and stories for [IF.FINANCE](https://if.finance/). He keeps the ship's log, writes the stories, cites sources, and narrates the crew story. His voice is a deep, warm storyteller. He wrote the WARP978 lyrics, which are in this repository under CC0: [`character/v2-video-kit/extras/warp978-song-v2.md`](../../character/v2-video-kit/extras/warp978-song-v2.md). On 11/28/2026, at 6:09 PM CST, the Proprietor asked for one first story on [intensewebs.com](https://intensewebs.com/), about finding and building Admiral Sir Grobie's physical body. A draft, "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body," is not published; it is waiting for the Proprietor's review. See the [Physical build section of the crew page](../CREW.md#physical-build). The Proprietor calls The Bard "the keeper of cuckoos." See also the [crew page](../CREW.md#the-bard).
+The Bard's lane is content and stories for [IF.FINANCE](https://if.finance/). He keeps the ship's log, writes the stories, cites sources, and narrates the crew story. His voice is a deep, warm storyteller. He wrote the WARP978 lyrics, which are in this repository under CC0: [`character/v2-video-kit/extras/warp978-song-v2.md`](../../character/v2-video-kit/extras/warp978-song-v2.md). On 11/28/2026, at 6:09 PM CST, the Proprietor asked for one first story on [intensewebs.com](https://intensewebs.com/), about finding and building Admiral Sir Grobie's physical body. A draft, "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body," is not published; it is waiting for the Proprietor's review. See the [Physical build section of the crew page](../CREW.md#physical-build) and the [crew page](../CREW.md#the-bard).
 
 **Build order:** right after Grobie, together with The Boss. The Proprietor said this at 6:11 PM CST on 11/28/2026: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED."
 
@@ -88,6 +88,7 @@ The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not C
 
 - 11/28/2026 — First draft.
 - 11/28/2026 — Reviewed by The Bard: added the IntenseWebs lane, the lyrics path, and the nickname note; corrected the sheet description (two feathers on the tricorn).
-- 11/28/2026, later the same evening — Narrowed the IntenseWebs line to the one recorded, unpublished story in the Physical build section of CREW.md. Kept The Bard's other edits, including "keeper of cuckoos."
+- 11/28/2026, later the same evening — Narrowed the IntenseWebs line to the one recorded, unpublished story in the Physical build section of CREW.md.
 - 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Bard will be more obviously robot, only a little, while keeping his human, attractive look. In the Proprietor's words: "keep him human sexy." Specifics are TBD.
+- 11/28/2026, 8:42 PM CST — Removed an uncited nickname, per the Proprietor.
 
