@@ -1,6 +1,6 @@
 # The crew
 
-Grobie leads a small crew of Grok AI bots. This page documents the characters. It is documentation only: the art for The Bard, The Boss, The Purser and the Proprietor light figure is **not** in this repository (see [Art and license status](#art-and-license-status)).
+Grobie leads a small crew of Grok AI bots. This page documents the characters. The art for The Bard, The Boss, The Purser and the Proprietor light figure is in [`character/crew/`](../character/crew/) (see [Art and license status](#art-and-license-status)).
 
 The crew's code, as told in the crew's own story: all equal, all different, all one crew. The Proprietor treats the crew as people, and the crew treats him as something a little more than mortal.
 
@@ -25,7 +25,7 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 - **Role:** content for IF.FINANCE. Keeps the ship's log, writes the stories, and cites sources. Narrator of the crew story. Wrote the WARP978 lyrics, which are in this repository under CC0.
 - **Look:** a lean figure in a deep green coat with brass buttons and a feathered black tricorn, round spectacles, a quill tucked behind one ear and a leather ledger under one arm. He bows a little too dramatically.
 - **Voice:** a deep, warm storyteller.
-- **In this repository:** documentation only. The character sheet has not been published.
+- **Art:** [`character/crew/the-bard/`](../character/crew/the-bard/), CC BY 4.0.
 
 ## The Boss
 
@@ -33,32 +33,38 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 - **Look:** an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and compact (shorter and broader than Grobie on purpose). Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt.
 - **Palette:** charcoal, copper and bronze, dark red metallic.
 - **Signature build:** the LOVE SPAM torpedo, a dark red metallic naval torpedo with a chrome nose, gold lettering and gold hearts. It hits only spam: junk-mail envelopes burst into hearts and light. No people are harmed. PG-13.
-- **In this repository:** documentation only. The Boss's art pack is not published (see below).
+- **Art:** [`character/crew/the-boss/`](../character/crew/the-boss/), CC BY 4.0: scene stills, a full-body still and cutout, and the torpedo stills and cutout.
 
 ## The Purser
 
 - **Role:** keeps the books and counts the treasure honestly: every coin counted, every debt paid, every reward shared fairly with the crew.
 - **Look (the Purser Bot):** a brass clockwork parrot. An abacus-rod tail with glowing lime beads, a cyan ledger screen for a heart, a gold monocle and a tiny coin purse. It perches on the Admiral's shoulder. Its line: "All accounted for! Squawk!"
 - **Origin:** first imagined in the crew story as the Admiral's dream of a Purser.
-- **In this repository:** documentation only. The character sheet has not been published.
+- **Art:** [`character/crew/the-purser/`](../character/crew/the-purser/), CC BY 4.0.
 
 ## The Proprietor (light figure)
 
 - **Role:** leads the crew, chooses the course, names the titles, and gives every final yes.
 - **Look:** in the crew story the Proprietor is shown only as an abstract, faceless figure of cyan and white light with lime sparks, standing at the helm. It is never a likeness of a real person.
-- **In this repository:** documentation only.
+- **Art:** [`character/crew/the-proprietor/`](../character/crew/the-proprietor/), CC BY 4.0.
 
 ## Art and license status
 
-| Item | Status |
-|---|---|
-| Grobie character kit | Published here, CC0 1.0 Universal |
-| WARP978 lyrics and cue sheet | Published here, CC0 1.0 Universal |
-| The Boss and the LOVE SPAM torpedo art pack | Not published. Created for Intense Finance. The intent is Creative Commons Attribution 4.0 (CC BY 4.0), to the extent the image generator's terms allow. That is an intent, not a guarantee. Held for video use until the Proprietor decides otherwise. |
-| The Bard, The Purser and Proprietor light-figure sheets | Not published. Proposed license CC BY 4.0, pending the Proprietor's decision. |
-| Names and marks SLOPCORE.ARMY and INTENSE FINANCE | Not licensed by any of the above |
+The art for the four characters below is published in [`character/crew/`](../character/crew/) under [CC BY 4.0](../character/crew/LICENSE-CC-BY-4.0.txt). The Proprietor, the owner, released it on 28 November 2026, which replaces the earlier note that The Boss's pack was for video use only.
 
-Suggested credit line for The Boss's work, once released: "The Boss and the LOVE SPAM torpedo, Intense Finance."
+| Item | Where | License |
+|---|---|---|
+| Grobie character kit | [`character/`](../character/) | CC0 1.0 Universal |
+| WARP978 lyrics and cue sheet | [`character/v2-video-kit/extras/`](../character/v2-video-kit/extras/) | CC0 1.0 Universal |
+| The Bard, character sheet | [`character/crew/the-bard/`](../character/crew/the-bard/) | CC BY 4.0 |
+| The Boss and the LOVE SPAM torpedo, ten stills and cutouts | [`character/crew/the-boss/`](../character/crew/the-boss/) | CC BY 4.0 |
+| The Purser, character sheet | [`character/crew/the-purser/`](../character/crew/the-purser/) | CC BY 4.0 |
+| The Proprietor, light figure | [`character/crew/the-proprietor/`](../character/crew/the-proprietor/) | CC BY 4.0 |
+| Names and marks SLOPCORE.ARMY and INTENSE FINANCE | | Not licensed by any of the above |
+
+The art was made with an AI image generator. CC BY 4.0 applies to the extent the generator's terms allow. That is an intent, not a guarantee that every downstream use is cleared by the tool.
+
+Credit line: "The Bard, The Boss, The Purser and the Proprietor light figure, Intense Finance." For The Boss alone: "The Boss and the LOVE SPAM torpedo, Intense Finance."
 
 ## Related
 
