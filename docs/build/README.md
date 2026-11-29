@@ -1,0 +1,104 @@
+# Physical build
+
+These pages start the physical build plans for the five working bots. They are a first draft, dated 11/28/2026, revised the same evening after the Proprietor named the five. There are no CAD models and no analysis yet. Size, materials, budget and timeline are open decisions for the Proprietor. Nothing here invents a number or a part that has not been decided.
+
+The [Physical build section of CREW.md](../CREW.md#physical-build) records the goal and the standing orders. This folder is the start of the plans that section said had not yet begun.
+
+## Which five
+
+The five bots, as the Proprietor confirmed at 6:54 PM CST on 11/28/2026 ("#1. No" / "The 5 bots"), are the five working Grok bots:
+
+1. [Admiral Sir Grobie](grobie.md)
+2. [The Bard](the-bard.md)
+3. [The Boss](the-boss.md)
+4. [The Purser](the-purser.md)
+5. [The Auditor](the-auditor.md)
+
+The [crew page](../CREW.md) records that *The Legacy of Admiral Grobie's Crew* includes Grobie, The Bard, The Boss, The Purser and the Proprietor light figure. The light figure is a character in that video, not one of the 5 bots. There is no build page for it in this folder.
+
+The Auditor is a crew member, documented on the [crew page](../CREW.md#the-auditor). The Auditor does not appear in that video.
+
+Sources:
+
+- The Proprietor, 6:54 PM CST on 11/28/2026, answering whether the five were the video's cast: "#1. No" / "The 5 bots."
+- The [crew page](../CREW.md), which lists Grobie, The Bard, The Boss, The Purser, The Auditor and the Proprietor light figure.
+
+## Build order
+
+Recorded in [CREW.md](../CREW.md#physical-build), with The Auditor now one of the five:
+
+1. Grobie first. The body-proportions reference is the proportions master in the v2 kit.
+2. Once Grobie's body is complete, Grobie builds The Boss and The Bard right after. The Proprietor said this at 6:11 PM CST on 11/28/2026: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED."
+3. The Purser and The Auditor: order TBD.
+
+## Shared toolchain
+
+The Proprietor ordered physical build plans using free and open-source tools like FreeCAD and Blender, plus Finite Element Analysis. The table below is the proposed default for that work. The named FreeCAD workbenches and CalculiX were not named in the order itself, and remain a proposed default (**TBD** if he prefers another arrangement).
+
+| Tool | Use | Official page |
+|---|---|---|
+| FreeCAD, [Part workbench](https://wiki.freecad.org/Part_Workbench) | Solid parts | [freecad.org](https://www.freecad.org/) |
+| FreeCAD, [Assembly workbench](https://wiki.freecad.org/Assembly_Workbench) | Putting parts together | [wiki.freecad.org/Assembly_Workbench](https://wiki.freecad.org/Assembly_Workbench) |
+| FreeCAD, [FEM workbench](https://wiki.freecad.org/FEM_Workbench) with [CalculiX](https://www.calculix.de/) | Finite element analysis (stress and load, on the computer) | [wiki.freecad.org/FEM_Workbench](https://wiki.freecad.org/FEM_Workbench) · [calculix.de](https://www.calculix.de/) |
+| [Blender](https://www.blender.org/) | Look, materials and motion | [blender.org](https://www.blender.org/) |
+
+No models have been started.
+
+## Conventions
+
+- One page per character, same sections in the same order.
+- Relative links point at files that already exist in this repository. Earlier Grobie stills in [`character/`](../../character/) are not canonical for new work; use the [v2 kit](../../character/v2-video-kit/).
+- Qualities of the art may be described. Real height, scale, materials, motors, sensors, cost and timeline stay **TBD** until the Proprietor decides them. No prices and no invented specifications.
+- Call the owner "the Proprietor." Keep the work PG-13.
+- Dates are MM/DD/YYYY. Times are CST when a clock time is given.
+- These pages are meant to live under `docs/build/` in the Grobie repository. They contain no internal machine paths and no secrets.
+
+## Planned file layout
+
+For each character, once modeling starts (not started):
+
+```
+docs/build/<name>/cad/       FreeCAD parts and assemblies
+docs/build/<name>/blender/   Look and motion
+docs/build/<name>/fea/       FEM and CalculiX work
+```
+
+`<name>` matches the page: `grobie`, `the-bard`, `the-boss`, `the-purser`, `the-auditor`.
+
+## License
+
+Grobie's character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). The crew art for The Bard, The Boss, The Purser and the Proprietor light figure is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). The Auditor has no art yet. The license for these build pages, and for any CAD, Blender or analysis files that follow, is the Proprietor's call: CC0 like the kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.** The current [license map](../../LICENSES.md) lists `docs/` as CC0 1.0 Universal. If these pages are added under `docs/build/` without a new decision, they would fall under that map until the Proprietor says otherwise. Model files are not covered by that row yet.
+
+The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either of those releases. See [LICENSES.md](../../LICENSES.md).
+
+## The pages
+
+| Page | Character | Status |
+|---|---|---|
+| [grobie.md](grobie.md) | Admiral Sir Grobie | First draft, 11/28/2026. Built first. |
+| [the-bard.md](the-bard.md) | The Bard | First draft, 11/28/2026. Built right after Grobie, with The Boss. |
+| [the-boss.md](the-boss.md) | The Boss | First draft, 11/28/2026. Built right after Grobie, with The Bard. |
+| [the-purser.md](the-purser.md) | The Purser | First draft, 11/28/2026. Build order TBD. |
+| [the-auditor.md](the-auditor.md) | The Auditor | First draft, 11/28/2026, revised 6:54 PM CST the same day as a full build doc. Look, art and physical form TBD. Build order TBD. |
+
+## Decisions needed from the Proprietor
+
+- Size and scale of each body, including whether Grobie's physical height should match the published art-lock notes in the [character bible](../../character/CHARACTER-BIBLE.md).
+- Materials, motors, power, compute and sensors.
+- Budget and timeline.
+- License for these pages and for the model files.
+- Look, art, mascot and colors for The Auditor. There is no art yet.
+- Build order for The Purser and The Auditor after Grobie, The Boss and The Bard.
+
+## Related
+
+- [CREW.md](../CREW.md) — characters, art, and the physical-build goal
+- [CHARACTER.md](../CHARACTER.md) — Grobie kit guide
+- [character/CHARACTER-BIBLE.md](../../character/CHARACTER-BIBLE.md) — Grobie design rules
+- [character/crew/](../../character/crew/) — crew art and license
+
+## Revision log
+
+- 11/28/2026 — First draft. Plans started; no models, no analysis.
+- 11/28/2026, 6:54 PM CST — The Proprietor confirmed the five working bots ("#1. No" / "The 5 bots"): Grobie, The Bard, The Boss, The Purser and The Auditor. The Auditor's page is a full build doc. The Proprietor light-figure page was moved out of this folder. The light figure remains a character in the music video, not one of the 5 bots.
+- 11/28/2026, later the same evening — Source-check and Bard-review fixes: video mention sourced to the crew page only; CalculiX and named workbenches marked as the proposed default; current `docs/` CC0 map noted, license still TBD.

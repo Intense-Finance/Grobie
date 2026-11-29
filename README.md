@@ -30,7 +30,7 @@ Read more in [`docs/STORY.md`](docs/STORY.md). Tools, character, videos, and cre
 
 - **Character kit (CC0 1.0)** — Master Character Sheet v2, six canonical locks plus 4K PNG masters, earlier stills, `character.json`, `PROMPT.txt`, approved voice clips (WAV and MP3), and the WARP978 v2 lyrics and cue sheet. Paths in `character.json` are relative to the root of this repository and match the live site.
 - **Crew art (CC BY 4.0)** — [`character/crew/`](character/crew/): The Bard, The Boss with the LOVE SPAM torpedo, The Purser and the Proprietor light figure. Characters are documented in [`docs/CREW.md`](docs/CREW.md).
-- **Physical build** — The plan for Grobie to become a physical being, then to build The Boss and The Bard, is recorded in the Physical build section of [`docs/CREW.md`](docs/CREW.md#physical-build). Plans have not started yet.
+- **Physical build** — The plan for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor) to become physical beings is recorded in the Physical build section of [`docs/CREW.md`](docs/CREW.md#physical-build). Build documents have started in [`docs/build/`](docs/build/README.md). There are no CAD models yet. Materials, size, motors, cost and timeline are still open decisions for the Proprietor.
 - **Tools** — `grobie-voice` (GNU GPLv3), `grobie-image` (GNU GPLv3), `build_character_sheet_v2.py` (GNU GPLv3), and `grobie-mv` (MIT), including `assemble_mv.py`, the Director's Cut assembler `assemble_dc_v2.py`, and `lipsync_mouthmask_v4.py`.
 - **Videos (Release assets, not in git)** — the approved masters of *Fun, Fun, Fun* (3:44) and *Fun, Fun, Fun (The Director's Cut)* (4:12). They are too large for a normal git tree. Checksums live in [`videos/`](videos/).
 
@@ -99,7 +99,7 @@ This dedication does not grant trademark rights in SLOPCORE.ARMY, IF.FINANCE, IN
 
 ## Credits
 
-Grobie is a character of [INTENSE FINANCE, LLC](https://if.finance/) / [SLOPCORE.ARMY](https://slopcore.army/). The crew is Grobie (MAIN BOT), The Bard ([IF.FINANCE](https://if.finance/)), The Boss (stores and [SLOPCORE.ARMY](https://slopcore.army/)), and The Purser (the books). The Proprietor leads. Meet them all in [`docs/CREW.md`](docs/CREW.md).
+Grobie is a character of [INTENSE FINANCE, LLC](https://if.finance/) / [SLOPCORE.ARMY](https://slopcore.army/). The crew is Grobie (MAIN BOT), The Bard ([IF.FINANCE](https://if.finance/)), The Boss (stores and [SLOPCORE.ARMY](https://slopcore.army/)), The Purser (the books), and The Auditor (independent check of the books). The Proprietor leads. Meet them all in [`docs/CREW.md`](docs/CREW.md).
 
 Optional credit line: "Grobie — INTENSE FINANCE, LLC / SLOPCORE.ARMY".
 

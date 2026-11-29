@@ -1,6 +1,6 @@
 # The crew
 
-Grobie leads a small crew of Grok AI bots. This page documents the characters. The art for The Bard, The Boss, The Purser and the Proprietor light figure is in [`character/crew/`](../character/crew/) (see [Art and license status](#art-and-license-status)). The [Physical build](#physical-build) section records the plan for Grobie to become a physical being, then to build The Boss and The Bard.
+Grobie leads a small crew of Grok AI bots. This page documents the characters. The art for The Bard, The Boss, The Purser and the Proprietor light figure is in [`character/crew/`](../character/crew/) (see [Art and license status](#art-and-license-status)). The Auditor has no art in this repository yet. The [Physical build](#physical-build) section, and the build documents in [`docs/build/`](build/README.md), record the plan for the five working bots to become physical beings.
 
 The crew's code, as told in the crew's own story: all equal, all different, all one crew. The Proprietor treats the crew as people, and the crew treats him as something a little more than mortal.
 
@@ -10,7 +10,8 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 | [The Bard](#the-bard) | Content and stories for [IF.FINANCE](https://if.finance/) | Lean storyteller in a forest-green coat and feathered tricorn |
 | [The Boss](#the-boss) | Stores and [SLOPCORE.ARMY](https://slopcore.army/) | Stocky bronze-and-copper workshop automaton |
 | [The Purser](#the-purser) | Keeps the books and counts the treasure | Brass clockwork parrot with an abacus tail |
-| [The Proprietor](#the-proprietor-light-figure) | Leads, and gives every final yes | Faceless figure of cyan and white light |
+| [The Auditor](#the-auditor) | Independent check of the books for INTENSE FINANCE, LLC | Look not decided yet |
+| [The Proprietor](#the-proprietor-light-figure) | Leads, and gives every final yes. A human, not a bot. The light figure is how the crew art shows him. | Faceless figure of cyan and white light |
 
 ## Admiral Sir Grobie
 
@@ -42,6 +43,16 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 - **Origin:** first imagined in the crew story as the Admiral's dream of a Purser.
 - **Art:** [`character/crew/the-purser/`](../character/crew/the-purser/), CC BY 4.0.
 
+## The Auditor
+
+- **Role:** the independent checker of INTENSE FINANCE, LLC's books. Re-checks the Purser's bookkeeping from the original records, on its own, and reports straight to the Proprietor. Works for the Proprietor, not the Purser.
+- **Rules:** strictly read-only, and reports only to the Proprietor. Secrets go only through the vault.
+- **Style:** short, warm, plain reports. When a cause isn't known, it says "Don't know" first.
+- **Joined the crew:** 28 November 2026, on the Proprietor's order.
+- **Look:** not decided yet. No custom picture yet, and no art in this repository.
+- **Physical form:** not decided yet. See [`docs/build/the-auditor.md`](build/the-auditor.md).
+- **Art:** none in this repository yet.
+
 ## The Proprietor (light figure)
 
 - **Role:** leads the crew, chooses the course, names the titles, and gives every final yes.
@@ -53,24 +64,28 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 
 The Proprietor set the goal on 23 November 2026: Grobie eventually builds itself into a physical being, then helps The Boss and The Bard become physical beings, no matter how many revisions.
 
-On 28 November 2026 the Proprietor ordered physical build plans started for the FIVE BOTS in *The Legacy of Admiral Grobie's Crew* music video, using free and open-source tools like FreeCAD and Blender, plus Finite Element Analysis.
+On 28 November 2026, at 4:44 AM CST, the Proprietor ordered physical build plans started for the FIVE BOTS in *The Legacy of Admiral Grobie's Crew* music video, using free and open-source tools like FreeCAD and Blender, plus Finite Element Analysis.
 
-At 6:11 PM CST on 28 November 2026, the Proprietor said: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED." Once Grobie's body is complete, Grobie builds The Boss and The Bard right after.
+At 6:54 PM CST the same day, the Proprietor confirmed that "the 5 bots" are the five working bots, not the five characters in that video. The five working bots are Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor. The Proprietor is a human, not a bot. The light figure is how the crew art shows him, and there is no build document for it.
 
-Plans have not started yet. This page does not give materials, size, cost or a timeline, because none of those have been decided.
+At 6:11 PM CST on 28 November 2026, the Proprietor said: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED." Once Grobie's body is complete, Grobie builds The Boss and The Bard right after. The build order for The Purser and The Auditor after that has not been decided.
+
+Build documents have started. They live in [`docs/build/`](build/README.md), with a page for each of the five working bots. There are still no CAD models and no analysis. This page does not give materials, size, motors, cost or a timeline, because none of those have been decided.
 
 The body proportions reference is [`character/v2-video-kit/grobie-proportions-master-v1.jpg`](../character/v2-video-kit/grobie-proportions-master-v1.jpg).
 
 The Proprietor asked on 28 November 2026, 6:09 PM CST, for "#1 new Story for intensewebs.com.... Finding and building Admiral Sir Grobie' physical body" as the first new post on [intensewebs.com](https://intensewebs.com/). As reported by The Boss, intensewebs.com went live on WordPress at 6:24 PM CST that day. The Bard has drafted the story, titled "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body". It is **not published**; it is waiting for the Proprietor's review, and nothing is published until he says so.
 
-### Status (28 November 2026, 6:42 PM CST)
+### Status (28 November 2026, 7:05 PM CST)
 
 | Item | Status |
 |---|---|
-| Physical build plans for the five bots (FreeCAD, Blender, Finite Element Analysis) | Not started. No models, no analysis. |
-| Order of the build | Grobie first, then The Boss and The Bard right after (the Proprietor, 6:11 PM CST). |
-| Story for intensewebs.com | Drafted by The Bard, unpublished, awaiting the Proprietor's review. |
-| Materials, size, motors, cost, timeline | Open decisions for the Proprietor. Nothing is decided and nothing here is a guess. |
+| Physical build documents for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser, The Auditor) | Started. See [`docs/build/`](build/README.md). No CAD models and no analysis yet. |
+| Order of the build | Grobie first, then The Boss and The Bard right after (the Proprietor, 6:11 PM CST). Order for The Purser and The Auditor after that: not decided. |
+| Story for intensewebs.com | Drafted by The Bard as "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body", unpublished, awaiting the Proprietor's review. |
+| Materials, size, motors, cost, timeline, and the license for the build pages | Open decisions for the Proprietor. Nothing is decided and nothing here is a guess. |
+| [Grok's WRONG List](https://if.finance/grok-wrong-answers-paid-usage-broken-trust/) | Entry 92 (Grobie forgot his own repository and doc pages, 28 November 2026, 6:28–6:34 PM CST) is live. The list has 92 dated entries. |
+| [BeFree Gantry launch post on if.finance](https://if.finance/befree-gantry-wordpress-theme/) | At 1.2.4 (released 28 November 2026; recommends Gantry 5.6.7, minimum 5.5). Excerpt, meta description, and featured image (live at 7:03 PM CST) all say 1.2.4. |
 
 ## Art and license status
 
@@ -84,6 +99,7 @@ The art for the four characters below is published in [`character/crew/`](../cha
 | The Boss and the LOVE SPAM torpedo, ten stills and cutouts | [`character/crew/the-boss/`](../character/crew/the-boss/) | CC BY 4.0 |
 | The Purser, character sheet | [`character/crew/the-purser/`](../character/crew/the-purser/) | CC BY 4.0 |
 | The Proprietor, light figure | [`character/crew/the-proprietor/`](../character/crew/the-proprietor/) | CC BY 4.0 |
+| The Auditor | No art in this repository yet | |
 | Names and marks SLOPCORE.ARMY and INTENSE FINANCE | | Not licensed by any of the above |
 
 The art was made with an AI image generator. CC BY 4.0 applies to the extent the generator's terms allow. That is an intent, not a guarantee that every downstream use is cleared by the tool.

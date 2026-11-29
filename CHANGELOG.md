@@ -4,12 +4,15 @@ All notable changes to Grobie are documented here. This project uses [Semantic V
 
 ## [Unreleased]
 
+### Added
+- `docs/build/`: physical build documents for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor). Linked from `docs/CREW.md#physical-build`.
+- `docs/CREW.md`: The Auditor added to the crew table and given a section (look and physical form not decided yet; no art in the repository). Also listed in `README.md`, `docs/CREDITS.md` and `docs/STORY.md`.
+
 ### Changed
+- `docs/CREW.md` Physical build: the five are the working bots, not the music-video five; build documents have started; status table updated (WRONG List entry 92 is live; the BeFree Gantry launch post on if.finance is at 1.2.4).
+- `docs/CHARACTER.md` and the README Physical build bullet: build documents have started in `docs/build/`.
 - `docs/CREW.md` Physical build: status table, and the intensewebs.com story is now recorded as drafted by The Bard, unpublished and awaiting the Proprietor's review (intensewebs.com went live on WordPress on 28 November 2026, per The Boss's report).
 - `docs/CHARACTER.md`: new Physical build section that links to `docs/CREW.md#physical-build`.
-
-### Added
-- `docs/CREW.md`: a Physical build section (the 23 November 2026 goal, the Proprietor's 28 November 2026 orders, current status, the body proportions reference, and the planned intensewebs.com story). Linked from the README.
 
 ## [1.0.1] - 2026-11-28
 
