@@ -27,7 +27,7 @@ Described from the [proportions master](../../character/v2-video-kit/grobie-prop
 
 Qualitative, as the art and the bible describe the lock: a tall, slim adult figure; a relatively small head; a long neck; long legs (the written lock says about half his height); a long officer's coat; five-fingered crystal-glass hands; a two-hand grip on the anchor shank just below the ring. The [character bible](../../character/CHARACTER-BIBLE.md) and the kit guide call the coat knee-length. The proportions master itself shows a hem clearly below the knee, nearer mid-calf. Real length is **TBD.**
 
-The character bible also records art-lock notes of "6 ft 2 in" and "about 6.8 heads." Those are notes on the character art, not a decision about the physical body. **Real height and scale for the physical build are TBD.**
+The character bible also records art-lock notes of "6 ft 2 in" and "about 6.8 heads." On 11/28/2026, at 9:29 PM CST, the Proprietor set the physical height: Admiral Sir Grobie will be 6' 2". That matches the art-lock height note. Other scale questions, including coat length above, stay **TBD.**
 
 ## Body plan
 
@@ -83,7 +83,7 @@ The Grobie character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). See also
 
 ## Decisions needed from the Proprietor
 
-- Physical height and scale, and whether they should follow the art-lock notes in the character bible.
+- Physical height: 6' 2" (the Proprietor, 11/28/2026, 9:29 PM CST), matching the art-lock height note in the character bible. Other scale questions remain open.
 - Materials, joints, hands, head, power, compute and sensors.
 - Budget and timeline.
 - License for this page and for the model files.
@@ -93,3 +93,4 @@ The Grobie character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). See also
 
 - 11/28/2026 — First draft.
 - 11/28/2026, later the same evening — Bard-review fixes: named the ☯️ on the upper-left chest; coat length left TBD because the written lock and the proportions plate differ; "faceted" added to the head description.
+- 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" by the Proprietor, matching the art-lock height note.

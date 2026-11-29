@@ -24,7 +24,7 @@ This is not a humanoid frame.
 
 ## Proportions
 
-There is no Purser proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a small bird, small enough to perch on a ship's rail, and the crew page says it perches on the Admiral's shoulder. **Real size and scale are TBD.** A measured scale relative to Grobie, once Grobie's physical height is decided, is listed under Decisions needed.
+There is no Purser proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a small bird, small enough to perch on a ship's rail, and the crew page says it perches on the Admiral's shoulder. **Real size and scale are TBD.** Admiral Sir Grobie's physical height is 6' 2". A measured scale for The Purser, relative to that height, is listed under Decisions needed. No size number for The Purser is invented here.
 
 ## Body plan
 
@@ -79,7 +79,7 @@ The Purser's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Cre
 
 ## Decisions needed from the Proprietor
 
-- Physical size and scale, including scale relative to Grobie, and whether to add a Purser proportions sheet.
+- Physical size and scale, including scale relative to Admiral Sir Grobie (6' 2"), and whether to add a Purser proportions sheet. No size number for The Purser has been decided.
 - Materials, joints, feet, beak, tail, power, compute, sensors and the chest screen.
 - Whether the monocle and coin purse are part of this build.
 - Build order relative to Grobie, The Boss and The Bard.
@@ -90,3 +90,4 @@ The Purser's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Cre
 
 - 11/28/2026 — First draft.
 - 11/28/2026, later the same evening — Wording fixes from The Bard's review and the Auditor's source check: dropped the unsourced bookkeeper and reporting lines; corrected the coin-purse description.
+- 11/28/2026, 9:29 PM CST — Noted Admiral Sir Grobie's physical height of 6' 2". The Purser's own size remains TBD.

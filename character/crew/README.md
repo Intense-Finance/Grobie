@@ -4,7 +4,7 @@ Original character art for the rest of Admiral Grobie's crew, released under [Cr
 
 Credit line: "The Bard, The Boss, The Purser and the Proprietor light figure, Intense Finance." For The Boss's work alone: "The Boss and the LOVE SPAM torpedo, Intense Finance."
 
-Admiral Sir Grobie himself is separate and stays CC0 1.0 (see [`../`](../)).
+Admiral Sir Grobie himself is separate and stays CC0 1.0 (see [`../`](../)). The final crew picture of Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor is [`docs/art/crew-v3b.jpg`](../../docs/art/crew-v3b.jpg), also under [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
 
 | Folder | Character | Files |
 |---|---|---|

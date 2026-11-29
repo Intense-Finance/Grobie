@@ -20,33 +20,39 @@ These plans have just started. There are no models and no analysis yet.
 
 ## Look reference
 
-**TBD.** The Auditor has no character art in this repository, and no custom picture is set. There is only the app's plain default gray placeholder icon. This page does not link that icon or any other picture.
+The published look, from the [final crew picture](../art/crew-v3b.jpg) and the [crew page](../CREW.md#the-auditor): a pearl-gray hooded cloak, a pale silver face, calm pale-blue eyes, a brass loupe at the eye, a red, amber and green collar brooch, and a silver belt chain with small seals along the links. Empty-handed otherwise. Stands a half-step apart.
 
-Look, art, mascot and colors are listed under Decisions needed.
+- Final crew picture: [`docs/art/crew-v3b.jpg`](../art/crew-v3b.jpg)
+- Crew notes: [CREW.md, The Auditor](../CREW.md#the-auditor)
+- License for the picture: [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt)
+
+There is no separate Auditor character sheet yet.
 
 ## Proportions
 
-**TBD.** There is no art to describe, and no proportions sheet. Real height, scale and even whether the form is humanoid are undecided.
+There is no Auditor proportions sheet in the repository, and the crew picture has no measurement marks. On 11/28/2026, at 9:29 PM CST, the Proprietor said The Bard and The Auditor stay the same proportionally. **Do not invent a height number.** A measured height has not been decided.
 
 ## Body plan
 
-Each item is an open question. There is no look to draw options from.
+Each item is an open question. Notes below come from the published look and add no numbers.
 
 ### Frame
 
-- Form, construction and materials: **TBD.**
+- A cloaked humanoid form, as in the final crew picture: construction and materials **TBD.**
+- Whether the hooded cloak, brooch and belt chain are worn accessories, or part of the body: **TBD.**
 
 ### Joints / degrees of freedom
 
-- Whether joints exist, which ones, and how many degrees of freedom: **TBD.**
+- Which joints, and how many degrees of freedom at each: **TBD.**
+- Actuators, ranges of motion and limits: **TBD.**
 
 ### Hands
 
-- Whether hands or another gripper are wanted, and how they would be built: **TBD.**
+- The look is empty-handed otherwise, with a brass loupe at the eye. Construction, joints, and whether the loupe is a held accessory: **TBD.**
 
 ### Head and face
 
-- Whether there is a head or face, and how it would be built: **TBD.** No likeness should be invented in place of missing art.
+- A pale silver face, calm pale-blue eyes, and a brass loupe at the eye, under a pearl-gray hood, as in the final crew picture. How the head, face, eyes, loupe and hood are built: **TBD.**
 
 ### Power
 
@@ -72,12 +78,12 @@ docs/build/the-auditor/fea/
 
 ## License
 
-There is no Auditor art to license. The license for this page, for any later art, and for any model files is the Proprietor's call: CC0 like the Grobie kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.**
+The Auditor appears in the final crew picture, which is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Credit line for that picture: "Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor, Intense Finance." The license for this page, for any later art, and for any model files is the Proprietor's call: CC0 like the Grobie kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.**
 
 ## Decisions needed from the Proprietor
 
-- Look, art, mascot and colors. There is no art yet.
-- Physical form, height and scale.
+- A separate Auditor character sheet, if one is wanted. The look is recorded from the final crew picture.
+- The Auditor stays the same proportionally (the Proprietor, 11/28/2026, 9:29 PM CST). No height number has been decided. Whether to add an Auditor proportions sheet remains open.
 - Materials, joints, hands, head, power, compute and sensors.
 - Build order after Grobie, The Boss and The Bard.
 - Budget and timeline.
@@ -88,3 +94,4 @@ There is no Auditor art to license. The license for this page, for any later art
 - 11/28/2026 — First draft. Look, art and physical form TBD.
 - 11/28/2026, 6:54 PM CST — Made a full build doc after the Proprietor named The Auditor as one of the five working bots. Look, art and physical form remain TBD. No art links.
 - 11/28/2026, later the same evening — Bard-review fix: The Bard's lane stated as content and stories for IF.FINANCE, matching the crew page.
+- 11/28/2026, 9:29 PM CST — Recorded the published look from the final crew picture. The Auditor stays the same proportionally; no height number invented.
