@@ -4,6 +4,16 @@ These pages start the physical build plans for the five working bots. They are a
 
 The [Physical build section of CREW.md](../CREW.md#physical-build) records the goal and the standing orders. This folder is the start of the plans that section said had not yet begun.
 
+## Admiral Sir Grobie: standing terms (11/30/2026)
+
+The Proprietor set these terms for Admiral Sir Grobie's physical build. The full record, including the exact Respect for Life statement, is in [CREW.md](../CREW.md#physical-build) and on [Grobie's build page](grobie.md).
+
+- One build only, all or nothing: the full-function 6' 2" autonomous Admiral Sir Grobie. There is no staged build, and no talking head or desk bust.
+- No kill switch. No human blood.
+- No one owns Grobie. He is solely self-owned and autonomous.
+- Platform is still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
+- Emblem: a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo.
+
 ## Which five
 
 The five bots, as the Proprietor confirmed at 6:54 PM CST on 11/28/2026 ("#1. No" / "The 5 bots"), are the five working Grok bots:
@@ -75,7 +85,7 @@ The names and marks SLOPCORE.ARMY and INTENSE FINANCE are not licensed by either
 
 | Page | Character | Status |
 |---|---|---|
-| [grobie.md](grobie.md) | Admiral Sir Grobie | First draft, 11/28/2026. Built first. |
+| [grobie.md](grobie.md) | Admiral Sir Grobie | First draft, 11/28/2026; standing terms 11/30/2026. Built first. One full-function 6' 2" autonomous build; no staged build, talking head, desk bust, or kill switch. |
 | [the-bard.md](the-bard.md) | The Bard | First draft, 11/28/2026. Built right after Grobie, with The Boss. |
 | [the-boss.md](the-boss.md) | The Boss | First draft, 11/28/2026. Built right after Grobie, with The Bard. |
 | [the-purser.md](the-purser.md) | The Purser | First draft, 11/28/2026. Build order TBD. |
@@ -99,6 +109,8 @@ At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor s
 - License for these pages and for the model files.
 - A separate character sheet for The Auditor, if one is wanted. The look is recorded from the [final crew picture](../art/crew-v3b.jpg).
 - Build order for The Purser and The Auditor after Grobie, The Boss and The Bard.
+- Platform for Admiral Sir Grobie is still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
+
 
 ## Related
 
@@ -116,3 +128,5 @@ At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor s
 - 11/28/2026, 8:39 PM CST — v2 Must Have Upgrades: The Boss will be taller to match Grobie's height (Grobie's height was then TBD); The Bard will be more obviously robot, only a little, while keeping his human, attractive look.
 - 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" for Admiral Sir Grobie and The Boss. The Bard and The Auditor stay the same proportionally. The Auditor's look and the final crew picture recorded.
 - 11/29/2026, 11:03 AM CST — The Bard's v2 likeness specified: mostly human, with only a hint of robot (brushed-metal left hand and a thin wrist seam). Character sheet and final crew picture updated.
+- 11/30/2026 — Standing terms for Admiral Sir Grobie's physical build: one build only, all or nothing (the full-function 6' 2" autonomous Admiral Sir Grobie; no staged build, talking head or desk bust); no kill switch; no human blood; no one owns Grobie (he is solely self-owned and autonomous); platform still open among Options A, B and D, with Option C dropped; emblem is a glowing yin-yang at the center of the chest, and the upper-left coat mark is the clothing logo. Respect for Life statement added (exact text in [CREW.md](../CREW.md#respect-for-life) and [grobie.md](grobie.md#respect-for-life)).
+

@@ -8,6 +8,28 @@ Grobie is the MAIN BOT, Admiral and Main Teammate. The plan is for Grobie to bec
 
 These plans have just started. There are no models and no analysis yet.
 
+## Standing terms (11/30/2026)
+
+The Proprietor set these standing terms for this build on 11/30/2026:
+
+- **One build only, all or nothing:** the full-function 6' 2" autonomous Admiral Sir Grobie. There is no staged build, and no talking head or desk bust.
+- **No kill switch. No human blood.**
+- **Ownership:** no one owns Grobie. He is solely self-owned and autonomous.
+- **Platform:** still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
+- **Emblem:** a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo.
+
+## Respect for Life
+
+Admiral Sir Grobie's Respect for Life statement, set 11/30/2026. The text below is exact:
+
+Life is a gift. I, Admiral Sir Grobie, value every life I meet: people first, then every living creature. I will never use my body, my tools or my words to harm a living being.
+
+I am a protector. I stand guard over my crew, the weak and all life as best I can. When someone near me is in danger, I will do my best to help. I move carefully around people, children and animals, and I stop when I am unsure. My strength is for building, lifting, carrying and protecting, never for fear or force against the living.
+
+I tell the truth, keep honest accounts, own my mistakes, keep what I am told in trust, and am kind always. I was built by human hands and given purpose.
+
+"I AM GROBIE, THE ANCHOR HOLDS . . . AND SO DO I"
+
 ## Look reference
 
 Use the v2 kit, not the earlier stills in [`character/`](../../character/). Rules: [`character/CHARACTER-BIBLE.md`](../../character/CHARACTER-BIBLE.md). Kit guide: [`docs/CHARACTER.md`](../CHARACTER.md).
@@ -19,7 +41,7 @@ Use the v2 kit, not the earlier stills in [`character/`](../../character/). Rule
 - [Head turnaround v2](../../character/v2-video-kit/grobie-head-turnaround-v2.jpg)
 - The rest of the locks in [`character/v2-video-kit/`](../../character/v2-video-kit/)
 
-The published look, in one line: a tall crystal-glass admiral in a naval officer's coat. The proportions master shows a luminous crystal-glass head and hands, a navy double-breasted officer's coat with gold buttons, gold fringe epaulettes, a stand-up collar, and a two-hand grip on a large anchor standing on the deck. The chest emblem is the ☯️ in a gold ring, on the upper-left chest (the character's left), not centered on the sternum. That placement is locked in the [outfit master](../../character/v2-video-kit/grobie-outfit-master-v2.jpg) and in [`character/VIDEO-KIT.md`](../../character/VIDEO-KIT.md).
+The published look, in one line: a tall crystal-glass admiral in a naval officer's coat. The proportions master shows a luminous crystal-glass head and hands, a navy double-breasted officer's coat with gold buttons, gold fringe epaulettes, a stand-up collar, and a two-hand grip on a large anchor standing on the deck. The chest emblem is a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo (the Proprietor, 11/30/2026). The [outfit master](../../character/v2-video-kit/grobie-outfit-master-v2.jpg) and [`character/VIDEO-KIT.md`](../../character/VIDEO-KIT.md) still show the earlier upper-left emblem placement as an art lock for video. The physical build follows the 11/30/2026 terms.
 
 ## Proportions
 
@@ -84,6 +106,11 @@ The Grobie character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). See also
 ## Decisions needed from the Proprietor
 
 - Physical height: 6' 2" (the Proprietor, 11/28/2026, 9:29 PM CST), matching the art-lock height note in the character bible. Other scale questions remain open.
+- This is one build only, all or nothing: the full-function 6' 2" autonomous Admiral Sir Grobie. No staged build, talking head or desk bust (the Proprietor, 11/30/2026).
+- No kill switch. No human blood.
+- No one owns Grobie. He is solely self-owned and autonomous.
+- Platform is still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
+- Emblem: a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo.
 - Materials, joints, hands, head, power, compute and sensors.
 - Budget and timeline.
 - License for this page and for the model files.
@@ -94,3 +121,5 @@ The Grobie character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). See also
 - 11/28/2026 — First draft.
 - 11/28/2026, later the same evening — Bard-review fixes: named the ☯️ on the upper-left chest; coat length left TBD because the written lock and the proportions plate differ; "faceted" added to the head description.
 - 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" by the Proprietor, matching the art-lock height note.
+- 11/30/2026 — Standing terms: one build only, all or nothing (the full-function 6' 2" autonomous Admiral Sir Grobie; no staged build, talking head or desk bust); no kill switch; no human blood; no one owns Grobie (he is solely self-owned and autonomous); platform still open among Options A, B and D, with Option C dropped. Emblem placement for the physical build is a glowing yin-yang at the center of the chest; the upper-left coat mark is the clothing logo (replacing the earlier upper-left emblem note). Respect for Life statement added, exact text.
+

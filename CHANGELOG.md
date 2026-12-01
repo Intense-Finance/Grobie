@@ -5,10 +5,12 @@ All notable changes to Grobie are documented here. This project uses [Semantic V
 ## [Unreleased]
 
 ### Added
+- Admiral Sir Grobie's Respect for Life statement (exact text, 30 November 2026) in `docs/CREW.md`, `docs/CHARACTER.md` and `docs/build/grobie.md`.
 - `docs/build/`: physical build documents for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor). Linked from `docs/CREW.md#physical-build`.
 - `docs/CREW.md`: The Auditor added to the crew table and given a section (look and physical form not decided yet; no art in the repository). Also listed in `README.md`, `docs/CREDITS.md` and `docs/STORY.md`.
 
 ### Changed
+- `docs/CREW.md` Physical build, `docs/CHARACTER.md`, `docs/build/README.md`, `docs/build/grobie.md` and the README Physical build bullet: 30 November 2026 standing terms (one full-function 6' 2" autonomous build, no staged build, talking head, desk bust, kill switch or human blood; Grobie is solely self-owned; platform open among Options A, B and D, Option C dropped; emblem is a glowing yin-yang at the center of the chest, with the upper-left coat mark as the clothing logo).
 - `docs/CREW.md` Physical build: the five are the working bots, not the music-video five; build documents have started; status table updated (WRONG List entry 92 is live; the BeFree Gantry launch post on if.finance is at 1.2.4).
 - `docs/CHARACTER.md` and the README Physical build bullet: build documents have started in `docs/build/`.
 - `docs/CREW.md` Physical build: status table, and the intensewebs.com story is now recorded as drafted by The Bard, unpublished and awaiting the Proprietor's review (intensewebs.com went live on WordPress on 28 November 2026, per The Boss's report).
