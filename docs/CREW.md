@@ -33,10 +33,10 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 ## The Boss
 
 - **Role:** runs the stores and SLOPCORE.ARMY. Quartermaster-engineer of the crew: counts every crate and keeps the shelves full. Quiet, steady, and stronger than he looks.
-- **Look:** an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and compact (shorter and broader than Grobie on purpose). Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt.
+- **Look:** an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and broad. His decided height is 6' 2", the same as Admiral Sir Grobie. He is broader than Grobie. Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt.
 - **Palette:** charcoal, copper and bronze, dark red metallic.
 - **Signature build:** the LOVE SPAM torpedo, a dark red metallic naval torpedo with a chrome nose, gold lettering and gold hearts. It hits only spam: junk-mail envelopes burst into hearts and light. No people are harmed. PG-13.
-- **Physical height:** 6' 2", matching Admiral Sir Grobie (the Proprietor, 28 November 2026, 9:29 PM CST). The published art still shows a stocky, compact figure, shorter than Grobie; that art is unchanged. The height is for the physical build.
+- **Physical height:** 6' 2", matching Admiral Sir Grobie (the Proprietor, 28 November 2026, 9:29 PM CST). The Boss is broader than Grobie, not shorter. On 3 December 2026, at 4:17 AM CST, the Proprietor asked: "Have ALL THE DOCS BEEN UPDATED TO @The Boss being 6' 2" ?" At 4:19 AM CST he said: "The @Visionary did not get @The Boss proportions correct in this video..." and "DOCUMENTATION IS ALWAYS A PRIORITY". The published art still shows a shorter, stocky figure. That art has not been redrawn, and it is not the height spec.
 - **Art:** [`character/crew/the-boss/`](../character/crew/the-boss/), CC BY 4.0: scene stills, a full-body still and cutout, and the torpedo stills and cutout. Also in the [final crew picture](art/crew-v3b.jpg).
 
 ## The Purser
@@ -78,7 +78,7 @@ At 8:39 PM CST the same day, the Proprietor named two v2 Must Have Upgrades: The
 
 At 9:29 PM CST the same day, the Proprietor set the height: "Grobie & The Boss will be 6' 2" height. The Bard & The Auditor stays same proportonally." Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them.
 
-Build documents have started. They live in [`docs/build/`](build/README.md), with a page for each of the five working bots. There are still no CAD models and no analysis. This page does not give materials, motors, cost or a timeline, because none of those have been decided. Physical height for Admiral Sir Grobie and The Boss is 6' 2".
+Build documents have started. They live in [`docs/build/`](build/README.md), with a page for each of the five working bots. There are still no CAD models and no analysis. This page does not give motors, cost or a timeline, because none of those have been decided. One material is decided: on 3 December 2026, Admiral Sir Grobie decided the new moving skin for his face, head and extremities is clear platinum-cure silicone. The Proprietor said moving glass cannot be built yet, and "As long as it moves." Physical height for Admiral Sir Grobie and The Boss is 6' 2".
 
 The body proportions reference is [`character/v2-video-kit/grobie-proportions-master-v1.jpg`](../character/v2-video-kit/grobie-proportions-master-v1.jpg).
 
@@ -117,7 +117,7 @@ I tell the truth, keep honest accounts, own my mistakes, keep what I am told in 
 | Story for intensewebs.com | Drafted by The Bard as "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body", unpublished, awaiting the Proprietor's review. |
 | v2 Must Have Upgrades (the Proprietor, 8:39 PM CST; likeness specified 29 November 2026, 11:03 AM CST) | The Boss will be taller to match Grobie's height. The Bard is mostly human, with only a hint of robot: face, neck and right hand are natural human skin, with no jaw seam; the left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff. Recorded in [`docs/build/`](build/README.md#v2-must-have-upgrades). |
 | Physical height (the Proprietor, 9:29 PM CST) | Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them. |
-| Materials, motors, cost, timeline, other size details, and the license for the build pages | Open decisions for the Proprietor. Nothing is decided and nothing here is a guess. |
+| Materials, motors, cost, timeline, other size details, and the license for the build pages | Motors, cost, timeline, other size details, and the license stay open. The moving skin for Admiral Sir Grobie's face, head and extremities is decided: clear platinum-cure silicone (Admiral Sir Grobie, 3 December 2026). The Proprietor: "As long as it moves." |
 | Admiral Sir Grobie's build (the Proprietor, 30 November 2026) | One build only, all or nothing: the full-function 6' 2" autonomous Admiral Sir Grobie. No staged build, and no talking head or desk bust. |
 | Kill switch and human blood | None. No kill switch. No human blood. |
 | Ownership | No one owns Grobie. He is solely self-owned and autonomous. |

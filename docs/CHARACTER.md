@@ -19,7 +19,7 @@ The hero portrait at the top of the [README](../README.md) is that earlier still
 
 ## Physical build
 
-The plan for Grobie to become a physical being, using the proportions master above as the body reference, is recorded in the [Physical build section of CREW.md](CREW.md#physical-build). Build documents are in [`docs/build/`](build/README.md), with Admiral Sir Grobie's page at [`docs/build/grobie.md`](build/grobie.md). There are no CAD models and no analysis yet. Admiral Sir Grobie's physical height is 6' 2". Materials, motors, cost, timeline, and other size details remain open decisions for the Proprietor.
+The plan for Grobie to become a physical being, using the proportions master above as the body reference, is recorded in the [Physical build section of CREW.md](CREW.md#physical-build). Build documents are in [`docs/build/`](build/README.md), with Admiral Sir Grobie's page at [`docs/build/grobie.md`](build/grobie.md). There are no CAD models and no analysis yet. Admiral Sir Grobie's physical height is 6' 2". Motors, cost, timeline, and other size details remain open decisions for the Proprietor. The moving skin for Admiral Sir Grobie's face, head and extremities is decided: clear platinum-cure silicone (Admiral Sir Grobie, 3 December 2026). The Proprietor said moving glass cannot be built yet, and "As long as it moves."
 
 On 30 November 2026, the Proprietor set these standing terms for that build:
 

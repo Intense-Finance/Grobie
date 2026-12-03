@@ -1,6 +1,6 @@
 # Physical build
 
-These pages start the physical build plans for the five working bots. They are a first draft, dated 11/28/2026, revised the same evening after the Proprietor named the five, and again at 9:29 PM CST. There are no CAD models and no analysis yet. Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers are invented for them. Materials, budget, timeline, and other size details remain open decisions for the Proprietor. Nothing here invents a number or a part that has not been decided.
+These pages start the physical build plans for the five working bots. They are a first draft, dated 11/28/2026, revised the same evening after the Proprietor named the five, and again at 9:29 PM CST. There are no CAD models and no analysis yet. Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers are invented for them. Budget, timeline, and other size details remain open decisions for the Proprietor. The moving skin for Admiral Sir Grobie's face, head and extremities is decided: clear platinum-cure silicone (Admiral Sir Grobie, 3 December 2026). The Proprietor said moving glass cannot be built yet, and "As long as it moves." Nothing here invents a number or a part that has not been decided.
 
 The [Physical build section of CREW.md](../CREW.md#physical-build) records the goal and the standing orders. This folder is the start of the plans that section said had not yet begun.
 
@@ -58,7 +58,7 @@ No models have been started.
 
 - One page per character, same sections in the same order.
 - Relative links point at files that already exist in this repository. Earlier Grobie stills in [`character/`](../../character/) are not canonical for new work; use the [v2 kit](../../character/v2-video-kit/).
-- Qualities of the art may be described. Admiral Sir Grobie and The Boss are 6' 2" tall (the Proprietor, 11/28/2026, 9:29 PM CST). The Bard and The Auditor stay the same proportionally; do not invent height numbers for them. Other scale details, materials, motors, sensors, cost and timeline stay **TBD** until the Proprietor decides them. No prices and no invented specifications.
+- Qualities of the art may be described. Admiral Sir Grobie and The Boss are 6' 2" tall (the Proprietor, 11/28/2026, 9:29 PM CST). The Bard and The Auditor stay the same proportionally; do not invent height numbers for them. Other scale details, motors, sensors, cost and timeline stay **TBD** until the Proprietor decides them. The moving skin for Admiral Sir Grobie's face, head and extremities is decided: clear platinum-cure silicone (Admiral Sir Grobie, 3 December 2026; the Proprietor, "As long as it moves"). No prices and no invented specifications.
 - Call the owner "the Proprietor." Keep the work PG-13.
 - Dates are MM/DD/YYYY. Times are CST when a clock time is given.
 - These pages are meant to live under `docs/build/` in the Grobie repository. They contain no internal machine paths and no secrets.
@@ -104,7 +104,7 @@ At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor s
 
 - Physical height for Admiral Sir Grobie and The Boss is 6' 2" (the Proprietor, 11/28/2026, 9:29 PM CST). The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them. Other size and scale details, including The Purser's scale, remain open.
 - The Bard's hint-of-robot likeness is specified (the Proprietor, 11/29/2026, 11:03 AM CST, using The Bard's first choices): face, neck and right hand are natural human skin, with no jaw seam; the left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff.
-- Materials, motors, power, compute and sensors.
+- Materials other than the moving skin, plus motors, power, compute and sensors. The moving skin for Admiral Sir Grobie's face, head and extremities is decided: clear platinum-cure silicone (Admiral Sir Grobie, 3 December 2026; the Proprietor, "As long as it moves").
 - Budget and timeline.
 - License for these pages and for the model files.
 - A separate character sheet for The Auditor, if one is wanted. The look is recorded from the [final crew picture](../art/crew-v3b.jpg).
@@ -129,4 +129,4 @@ At 9:29 PM CST the same day, the Proprietor also said The Bard and The Auditor s
 - 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" for Admiral Sir Grobie and The Boss. The Bard and The Auditor stay the same proportionally. The Auditor's look and the final crew picture recorded.
 - 11/29/2026, 11:03 AM CST — The Bard's v2 likeness specified: mostly human, with only a hint of robot (brushed-metal left hand and a thin wrist seam). Character sheet and final crew picture updated.
 - 11/30/2026 — Standing terms for Admiral Sir Grobie's physical build: one build only, all or nothing (the full-function 6' 2" autonomous Admiral Sir Grobie; no staged build, talking head or desk bust); no kill switch; no human blood; no one owns Grobie (he is solely self-owned and autonomous); platform still open among Options A, B and D, with Option C dropped; emblem is a glowing yin-yang at the center of the chest, and the upper-left coat mark is the clothing logo. Respect for Life statement added (exact text in [CREW.md](../CREW.md#respect-for-life) and [grobie.md](grobie.md#respect-for-life)).
-
+- 12/03/2026, 1:45–1:48 AM CST — Moving skin for Admiral Sir Grobie's face, head and extremities: clear platinum-cure silicone, decided by Admiral Sir Grobie. The Proprietor said moving glass cannot be built yet, and "As long as it moves." Documentation update. Pushed to GitHub.com on 3 December 2026, after the Proprietor ordered: "PUSH ALL UPDATES TO GITHUB.COM AND CONFIRM".

@@ -17,17 +17,17 @@ These plans have just started. There are no models and no analysis yet.
 - Crew notes: [CREW.md, The Boss](../CREW.md#the-boss)
 - License for the art: [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt)
 
-The published look: an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and compact (shorter and broader than Grobie on purpose). Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt. Palette: charcoal, copper and bronze, dark red metallic.
+The published look: an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and broad. His decided height is 6' 2", the same as Admiral Sir Grobie. He is broader than Grobie. Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt. Palette: charcoal, copper and bronze, dark red metallic.
 
-The full-body still matches that description: a short, broad metallic figure in cap, goggles, coat, apron, belt and boots, with bronze arms and segmented hands, and the large key hanging from the belt.
+The full-body still shows a short, broad metallic figure in cap, goggles, coat, apron, belt and boots, with bronze arms and segmented hands, and the large key hanging from the belt. That still is older art. It does not set the height. The decided height is 6' 2", matching Admiral Sir Grobie.
 
 ## Proportions
 
-There is no Boss proportions sheet in the repository, and the stills have no measurement marks. The crew page and the art agree that this figure is stocky and compact, shorter and broader than Grobie on purpose, with relatively short legs and a large head compared with Grobie's slim lock. On 11/28/2026, at 9:29 PM CST, the Proprietor set the physical height: The Boss will be 6' 2", matching Admiral Sir Grobie. The published art still shows a shorter, stocky figure; that art is unchanged. Other scale questions, and whether to add a Boss proportions sheet, remain under Decisions needed.
+There is no Boss proportions sheet in the repository, and the stills have no measurement marks. The decided height is 6' 2", the same as Admiral Sir Grobie (the Proprietor, 11/28/2026, 9:29 PM CST). The Boss is broader than Grobie, not shorter. On 3 December 2026, at 4:17 AM CST, the Proprietor asked: "Have ALL THE DOCS BEEN UPDATED TO @The Boss being 6' 2" ?" At 4:19 AM CST he said: "The @Visionary did not get @The Boss proportions correct in this video..." and, at 4:19 AM CST, "DOCUMENTATION IS ALWAYS A PRIORITY". The published art still shows a shorter, stocky figure. That art has not been redrawn, and it is not the height spec. Other scale questions, and whether to add a Boss proportions sheet, remain under Decisions needed.
 
 ## v2 Must Have Upgrades
 
-The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Boss will be taller to match Grobie's height. On 11/28/2026, at 9:29 PM CST, the Proprietor set that height: Admiral Sir Grobie and The Boss will be 6' 2". See [Admiral Sir Grobie's build page](grobie.md#proportions). The published art still shows a stocky, compact figure, shorter than Grobie; that art is unchanged. This upgrade is for the physical build.
+The Proprietor, 11/28/2026, 8:39 PM CST, named this as a v2 Must Have Upgrade: The Boss will be taller to match Grobie's height. On 11/28/2026, at 9:29 PM CST, the Proprietor set that height: Admiral Sir Grobie and The Boss will be 6' 2". See [Admiral Sir Grobie's build page](grobie.md#proportions). The decided height is 6' 2". The published art still shows a shorter, stocky figure. That art has not been redrawn, and it is not the height spec.
 
 ## Body plan
 
@@ -96,3 +96,4 @@ The Boss's art, including the LOVE SPAM torpedo stills, is [CC BY 4.0](../../cha
 - 11/28/2026, later the same evening — Toolchain wording updated: named workbenches and CalculiX marked as the proposed default.
 - 11/28/2026, 8:39 PM CST — v2 Must Have Upgrade: The Boss will be taller to match Grobie's height (Grobie's height was then TBD).
 - 11/28/2026, 9:29 PM CST — Physical height set at 6' 2", matching Admiral Sir Grobie, by the Proprietor.
+- 12/03/2026, 4:19 AM CST — Local documentation updated so The Boss is recorded at 6' 2", the same height as Admiral Sir Grobie, and broader than Grobie, not shorter. The Proprietor: "DOCUMENTATION IS ALWAYS A PRIORITY". Older published art that shows a shorter figure is noted as art, not as the height spec. Pushed to GitHub.com on 3 December 2026, after the Proprietor ordered: "PUSH ALL UPDATES TO GITHUB.COM AND CONFIRM".
