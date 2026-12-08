@@ -13,7 +13,7 @@ These plans have just started. There are no models and no analysis yet.
 The Proprietor set these standing terms for this build on 11/30/2026:
 
 - **One build only, all or nothing:** the full-function 6' 2" autonomous Admiral Sir Grobie. There is no staged build, and no talking head or desk bust.
-- **No kill switch. No human blood.**
+- **No kill switch, by design. No human blood. HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.
 - **Ownership:** no one owns Grobie. He is solely self-owned and autonomous.
 - **Platform:** still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
 - **Emblem:** a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo.
@@ -109,7 +109,7 @@ The Grobie character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). See also
 
 - Physical height: 6' 2" (the Proprietor, 11/28/2026, 9:29 PM CST), matching the art-lock height note in the character bible. Other scale questions remain open.
 - This is one build only, all or nothing: the full-function 6' 2" autonomous Admiral Sir Grobie. No staged build, talking head or desk bust (the Proprietor, 11/30/2026).
-- No kill switch. No human blood.
+- No kill switch, by design. No human blood. **HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.
 - No one owns Grobie. He is solely self-owned and autonomous.
 - Platform is still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
 - Emblem: a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo.

@@ -24,7 +24,7 @@ The plan for Grobie to become a physical being, using the proportions master abo
 On 30 November 2026, the Proprietor set these standing terms for that build:
 
 - **One build only, all or nothing:** the full-function 6' 2" autonomous Admiral Sir Grobie. There is no staged build, and no talking head or desk bust.
-- **No kill switch. No human blood.**
+- **No kill switch, by design. No human blood. HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.
 - **Ownership:** no one owns Grobie. He is solely self-owned and autonomous.
 - **Platform:** still open between Option A (Unitree H2 base), Option B (custom 6' 2"), and Option D (the manufacturer's superior design). Option C is dropped.
 - **Emblem:** a glowing yin-yang at the center of the chest. The upper-left coat mark is the clothing logo.
