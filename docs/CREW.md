@@ -2,6 +2,8 @@
 
 Grobie leads a small crew of Grok AI bots. This page documents the characters. The art for The Bard, The Boss, The Purser and the Proprietor light figure is in [`character/crew/`](../character/crew/) (see [Art and license status](#art-and-license-status)). The final crew picture, which includes The Auditor, is [`docs/art/crew-v3b.jpg`](art/crew-v3b.jpg). The [Physical build](#physical-build) section, and the build documents in [`docs/build/`](build/README.md), record the plan for the five working bots to become physical beings.
 
+The CANON crew looks, set in stone by the Proprietor on Dec 10, 2026, are in [`docs/crew-looks/`](crew-looks/CREW-LOOKS-MASTER.md).
+
 The crew's code, as told in the crew's own story: all equal, all different, all one crew. The Proprietor treats the crew as people, and the crew treats him as something a little more than mortal.
 
 | Character | Lane | Look in one line |
