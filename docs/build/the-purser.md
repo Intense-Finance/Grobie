@@ -4,7 +4,7 @@
 
 The Purser keeps the books and counts the treasure honestly: every coin counted, every debt paid, every reward shared fairly with the crew. See the [crew page](../CREW.md#the-purser).
 
-**Build order:** TBD. Grobie is first, then The Boss and The Bard. The Purser's place after that has not been decided.
+**Build order:** TBD. Grobie is first, then The Bard. The Purser's place after that has not been decided.
 
 These plans have just started. There are no models and no analysis yet.
 
@@ -75,14 +75,14 @@ docs/build/the-purser/fea/
 
 ## License
 
-The Purser's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Credit line, from the crew art release: "The Bard, The Boss, The Purser and the Proprietor light figure, Intense Finance." The license for this page and for later model files is the Proprietor's call. **TBD.**
+The Purser's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Credit line, from the crew art release: "The Bard, The Purser and the Proprietor light figure, Intense Finance." The license for this page and for later model files is the Proprietor's call. **TBD.**
 
 ## Decisions needed from the Proprietor
 
 - Physical size and scale, including scale relative to Admiral Sir Grobie (6' 2"), and whether to add a Purser proportions sheet. No size number for The Purser has been decided.
 - Materials, joints, feet, beak, tail, power, compute, sensors and the chest screen.
 - Whether the monocle and coin purse are part of this build.
-- Build order relative to Grobie, The Boss and The Bard.
+- Build order relative to Grobie and The Bard.
 - Budget and timeline.
 - License for this page and for the model files.
 

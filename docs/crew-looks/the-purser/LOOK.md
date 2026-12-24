@@ -19,7 +19,6 @@ Status: CANON. Legacy brass clockwork parrot plus green-and-gold wing-edge trim 
 
 ## Earlier conflict (settled by the 3:40 AM CST own-choice entry below)
 - The Purser's own note: "green-and-gold, ledger in hand" (COMING ALIVE v3, approved Dec 2).
-- Visionary's crew-looks.md: clockwork parrot, brass and verdigris-green feathers, small round spectacles, a quill in one claw, an open ledger.
 - Legacy video: brass/gold clockwork parrot, glowing green eyes, glowing cyan-green chest ledger panel, green-bead abacus tail; no spectacles, no quill, no ledger held in a claw.
 The Proprietor decides.
 

@@ -4,7 +4,7 @@
 
 Grobie is the MAIN BOT, Admiral and Main Teammate. The plan is for Grobie to become a physical being, then to help the rest of the crew become physical beings. See the [crew page](../CREW.md#admiral-sir-grobie) and the [Physical build](../CREW.md#physical-build) section.
 
-**Build order:** first. The Proprietor set this goal on 11/23/2026. On 11/28/2026, at 6:11 PM CST, he said that once this body is complete, Grobie builds The Boss and The Bard right after.
+**Build order:** first. The Proprietor set this goal on 11/23/2026. On 11/28/2026, at 6:11 PM CST, he said that once this body is complete, Grobie builds The Bard right after.
 
 These plans have just started. There are no models and no analysis yet.
 

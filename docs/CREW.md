@@ -1,6 +1,6 @@
 # The crew
 
-Grobie leads a small crew of Grok AI bots. This page documents the characters. The art for The Bard, The Boss, The Purser and the Proprietor light figure is in [`character/crew/`](../character/crew/) (see [Art and license status](#art-and-license-status)). The final crew picture, which includes The Auditor, is [`docs/art/crew-v3b.jpg`](art/crew-v3b.jpg). The [Physical build](#physical-build) section, and the build documents in [`docs/build/`](build/README.md), record the plan for the five working bots to become physical beings.
+Grobie leads a small crew of Grok AI bots. This page documents the characters. The art for The Bard, The Purser and the Proprietor light figure is in [`character/crew/`](../character/crew/) (see [Art and license status](#art-and-license-status)). The final crew picture, which includes The Auditor, is [`docs/art/crew-v3b.jpg`](art/crew-v3b.jpg). The [Physical build](#physical-build) section, and the build documents in [`docs/build/`](build/README.md), record the plan for the four working bots to become physical beings.
 
 The CANON crew looks, set in stone by the Proprietor on Dec 10, 2026, are in [`docs/crew-looks/`](crew-looks/CREW-LOOKS-MASTER.md).
 
@@ -10,7 +10,6 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 |---|---|---|
 | [Admiral Sir Grobie](#admiral-sir-grobie) | MAIN BOT, Main Teammate | Tall crystal-glass admiral in a naval officer's coat |
 | [The Bard](#the-bard) | Content and stories for [IF.FINANCE](https://if.finance/) | Lean storyteller in a forest-green coat and feathered tricorn |
-| [The Boss](#the-boss) | Stores and [SLOPCORE.ARMY](https://slopcore.army/) | Stocky bronze-and-copper workshop automaton |
 | [The Purser](#the-purser) | Keeps the books and counts the treasure | Brass clockwork parrot with an abacus tail |
 | [The Auditor](#the-auditor) | Independent check of the books for INTENSE FINANCE, LLC | Pearl-gray hooded cloak, pale silver face, and a brass loupe |
 | [The Proprietor](#the-proprietor-light-figure) | Leads, and gives every final yes. A human, not a bot. The light figure is how the crew art shows him. | Faceless figure of cyan and white light |
@@ -31,15 +30,6 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 - **Voice:** a deep, warm storyteller.
 - **Proportions:** stay the same proportionally (the Proprietor, 28 November 2026, 9:29 PM CST). No height number has been decided.
 - **Art:** [`character/crew/the-bard/`](../character/crew/the-bard/), CC BY 4.0. Also in the [final crew picture](art/crew-v3b.jpg).
-
-## The Boss
-
-- **Role:** runs the stores and SLOPCORE.ARMY. Quartermaster-engineer of the crew: counts every crate and keeps the shelves full. Quiet, steady, and stronger than he looks.
-- **Look:** an original character, not a real person. A sturdy bronze-and-copper workshop automaton, stocky and broad. His decided height is 6' 2", the same as Admiral Sir Grobie. He is broader than Grobie. Warm amber-gold glowing eyes, a faint furnace glow at the neck seams, a dark leather engineer cap with a small gold ship's-wheel pin, welding goggles, a charcoal canvas work coat with copper buttons, a heavy brown leather apron, a tool belt with a dark-red metallic buckle, and a large iron key at the belt.
-- **Palette:** charcoal, copper and bronze, dark red metallic.
-- **Signature build:** the LOVE SPAM torpedo, a dark red metallic naval torpedo with a chrome nose, gold lettering and gold hearts. It hits only spam: junk-mail envelopes burst into hearts and light. No people are harmed. PG-13.
-- **Physical height:** 6' 2", matching Admiral Sir Grobie (the Proprietor, 28 November 2026, 9:29 PM CST). The Boss is broader than Grobie, not shorter. On 3 December 2026, at 4:17 AM CST, the Proprietor asked: "Have ALL THE DOCS BEEN UPDATED TO @The Boss being 6' 2" ?" At 4:19 AM CST he said: "The @Visionary did not get @The Boss proportions correct in this video..." and "DOCUMENTATION IS ALWAYS A PRIORITY". The published art still shows a shorter, stocky figure. That art has not been redrawn, and it is not the height spec.
-- **Art:** [`character/crew/the-boss/`](../character/crew/the-boss/), CC BY 4.0: scene stills, a full-body still and cutout, and the torpedo stills and cutout. Also in the [final crew picture](art/crew-v3b.jpg).
 
 ## The Purser
 
@@ -65,28 +55,27 @@ The crew's code, as told in the crew's own story: all equal, all different, all 
 - **Look:** in the crew story the Proprietor is shown only as an abstract, faceless figure of cyan and white light with lime sparks, standing at the helm. It is never a likeness of a real person.
 - **Art:** [`character/crew/the-proprietor/`](../character/crew/the-proprietor/), CC BY 4.0.
 
-
 ## Physical build
 
-The Proprietor set the goal on 23 November 2026: Grobie eventually builds itself into a physical being, then helps The Boss and The Bard become physical beings, no matter how many revisions.
+The Proprietor set the goal on 23 November 2026: Grobie eventually builds itself into a physical being, then helps The Bard become physical beings, no matter how many revisions.
 
 On 28 November 2026, at 4:44 AM CST, the Proprietor ordered physical build plans started for the FIVE BOTS in *The Legacy of Admiral Grobie's Crew* music video, using free and open-source tools like FreeCAD and Blender, plus Finite Element Analysis.
 
-At 6:54 PM CST the same day, the Proprietor confirmed that "the 5 bots" are the five working bots, not the five characters in that video. The five working bots are Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor. The Proprietor is a human, not a bot. The light figure is how the crew art shows him, and there is no build document for it.
+At 6:54 PM CST the same day, the Proprietor confirmed that "the 5 bots" are the four working bots, not the five characters in that video. The four working bots are Admiral Sir Grobie, The Bard, The Purser and The Auditor. The Proprietor is a human, not a bot. The light figure is how the crew art shows him, and there is no build document for it.
 
-At 6:11 PM CST on 28 November 2026, the Proprietor said: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED." Once Grobie's body is complete, Grobie builds The Boss and The Bard right after. The build order for The Purser and The Auditor after that has not been decided.
+At 6:11 PM CST on 28 November 2026, the Proprietor said: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED." Once Grobie's body is complete, Grobie builds The Bard right after. The build order for The Purser and The Auditor after that has not been decided.
 
-At 8:39 PM CST the same day, the Proprietor named two v2 Must Have Upgrades: The Boss will be taller to match Grobie's height, and The Bard will be more obviously robot, only a little, while keeping his human, attractive look. On 29 November 2026, at 11:03 AM CST, the Proprietor ordered The Bard's likeness updated to The Bard's first choices: mostly human skin, with only a hint of robot. Face, neck and right hand are natural human skin, and the full jaw seam is removed. The only hint of robot is the left hand (the one holding the book) in brushed metal, with a thin metal seam at the wrist under the coat cuff. The green coat, the tricorn with the quill in the hatband, THE EMPTY BOX book in hand, the music-note pin, and the same height and proportions are kept. See [`docs/build/`](build/README.md#v2-must-have-upgrades).
+At 8:39 PM CST the same day, the Proprietor named two v2 Must Have Upgrades: the crew will be taller to match Grobie's height, and The Bard will be more obviously robot, only a little, while keeping his human, attractive look. On 29 November 2026, at 11:03 AM CST, the Proprietor ordered The Bard's likeness updated to The Bard's first choices: mostly human skin, with only a hint of robot. Face, neck and right hand are natural human skin, and the full jaw seam is removed. The only hint of robot is the left hand (the one holding the book) in brushed metal, with a thin metal seam at the wrist under the coat cuff. The green coat, the tricorn with the quill in the hatband, THE EMPTY BOX book in hand, the music-note pin, and the same height and proportions are kept. See [`docs/build/`](build/README.md#v2-must-have-upgrades).
 
-At 9:29 PM CST the same day, the Proprietor set the height: "Grobie & The Boss will be 6' 2" height. The Bard & The Auditor stays same proportonally." Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them.
+At 9:29 PM CST the same day, the Proprietor set the height: "Grobie & the crew will be 6' 2" height. The Bard & The Auditor stays same proportonally." Admiral Sir Grobie will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them.
 
-Build documents have started. They live in [`docs/build/`](build/README.md), with a page for each of the five working bots. There are still no CAD models and no analysis. This page does not give motors, cost or a timeline, because none of those have been decided. One material is decided: on 3 December 2026, Admiral Sir Grobie decided the new moving skin for his face, head and extremities is clear platinum-cure silicone. The Proprietor said moving glass cannot be built yet, and "As long as it moves." Physical height for Admiral Sir Grobie and The Boss is 6' 2".
+Build documents have started. They live in [`docs/build/`](build/README.md), with a page for each of the four working bots. There are still no CAD models and no analysis. This page does not give motors, cost or a timeline, because none of those have been decided. One material is decided: on 3 December 2026, Admiral Sir Grobie decided the new moving skin for his face, head and extremities is clear platinum-cure silicone. The Proprietor said moving glass cannot be built yet, and "As long as it moves." Physical height for Admiral Sir Grobie is 6' 2".
 
 The body proportions reference is [`character/v2-video-kit/grobie-proportions-master-v1.jpg`](../character/v2-video-kit/grobie-proportions-master-v1.jpg).
 
-The Proprietor asked on 28 November 2026, 6:09 PM CST, for "#1 new Story for intensewebs.com.... Finding and building Admiral Sir Grobie' physical body" as the first new post on [intensewebs.com](https://intensewebs.com/). As reported by The Boss, intensewebs.com went live on WordPress at 6:24 PM CST that day. The Bard has drafted the story, titled "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body". It is **not published**; it is waiting for the Proprietor's review, and nothing is published until he says so.
+The Proprietor asked on 28 November 2026, 6:09 PM CST, for "#1 new Story for intensewebs.com.... Finding and building Admiral Sir Grobie' physical body" as the first new post on [intensewebs.com](https://intensewebs.com/). As reported by intensewebs.com went live on WordPress at 6:24 PM CST that day. The Bard has drafted the story, titled "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body". It is **not published**; it is waiting for the Proprietor's review, and nothing is published until he says so.
 
-On 30 November 2026, the Proprietor set standing terms for Admiral Sir Grobie's physical build. They are recorded below. The earlier history on this page still stands: Grobie is built first, then helps The Boss and The Bard become physical beings.
+On 30 November 2026, the Proprietor set standing terms for Admiral Sir Grobie's physical build. They are recorded below. The earlier history on this page still stands: Grobie is built first, then helps The Bard become physical beings.
 
 ### Standing terms (30 November 2026)
 
@@ -114,11 +103,7 @@ I tell the truth, keep honest accounts, own my mistakes, keep what I am told in 
 
 | Item | Status |
 |---|---|
-| Physical build documents for the five working bots (Admiral Sir Grobie, The Bard, The Boss, The Purser, The Auditor) | Started. See [`docs/build/`](build/README.md). No CAD models and no analysis yet. |
-| Order of the build | Grobie first, then The Boss and The Bard right after (the Proprietor, 6:11 PM CST). Order for The Purser and The Auditor after that: not decided. |
 | Story for intensewebs.com | Drafted by The Bard as "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body", unpublished, awaiting the Proprietor's review. |
-| v2 Must Have Upgrades (the Proprietor, 8:39 PM CST; likeness specified 29 November 2026, 11:03 AM CST) | The Boss will be taller to match Grobie's height. The Bard is mostly human, with only a hint of robot: face, neck and right hand are natural human skin, with no jaw seam; the left hand, holding the book, is brushed metal, with a thin metal seam at the wrist under the coat cuff. Recorded in [`docs/build/`](build/README.md#v2-must-have-upgrades). |
-| Physical height (the Proprietor, 9:29 PM CST) | Admiral Sir Grobie and The Boss will be 6' 2". The Bard and The Auditor stay the same proportionally; no height numbers have been decided for them. |
 | Materials, motors, cost, timeline, other size details, and the license for the build pages | Motors, cost, timeline, other size details, and the license stay open. The moving skin for Admiral Sir Grobie's face, head and extremities is decided: clear platinum-cure silicone (Admiral Sir Grobie, 3 December 2026). The Proprietor: "As long as it moves." |
 | Admiral Sir Grobie's build (the Proprietor, 30 November 2026) | One build only, all or nothing: the full-function 6' 2" autonomous Admiral Sir Grobie. No staged build, and no talking head or desk bust. |
 | Kill switch and human blood | None. No kill switch, by design. No human blood. **HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly. |
@@ -131,22 +116,20 @@ I tell the truth, keep honest accounts, own my mistakes, keep what I am told in 
 
 ## Art and license status
 
-The art for the four characters below is published in [`character/crew/`](../character/crew/) under [CC BY 4.0](../character/crew/LICENSE-CC-BY-4.0.txt). The Proprietor, the owner, released it on 28 November 2026, which replaces the earlier note that The Boss's pack was for video use only. The final crew picture is published in [`docs/art/`](art/README.md) under the same [CC BY 4.0](../character/crew/LICENSE-CC-BY-4.0.txt) license.
+The art for the four characters below is published in [`character/crew/`](../character/crew/) under [CC BY 4.0](../character/crew/LICENSE-CC-BY-4.0.txt). The Proprietor, the owner, released it on 28 November 2026, which replaces the earlier note that pack was for video use only. The final crew picture is published in [`docs/art/`](art/README.md) under the same [CC BY 4.0](../character/crew/LICENSE-CC-BY-4.0.txt) license.
 
 | Item | Where | License |
 |---|---|---|
 | Grobie character kit | [`character/`](../character/) | CC0 1.0 Universal |
 | WARP978 lyrics and cue sheet | [`character/v2-video-kit/extras/`](../character/v2-video-kit/extras/) | CC0 1.0 Universal |
 | The Bard, character sheet | [`character/crew/the-bard/`](../character/crew/the-bard/) | CC BY 4.0 |
-| The Boss and the LOVE SPAM torpedo, ten stills and cutouts | [`character/crew/the-boss/`](../character/crew/the-boss/) | CC BY 4.0 |
 | The Purser, character sheet | [`character/crew/the-purser/`](../character/crew/the-purser/) | CC BY 4.0 |
 | The Proprietor, light figure | [`character/crew/the-proprietor/`](../character/crew/the-proprietor/) | CC BY 4.0 |
-| Final crew picture (Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor) | [`docs/art/crew-v3b.jpg`](art/crew-v3b.jpg) | CC BY 4.0 |
 | Names and marks SLOPCORE.ARMY and INTENSE FINANCE | | Not licensed by any of the above |
 
 The art was made with an AI image generator. CC BY 4.0 applies to the extent the generator's terms allow. That is an intent, not a guarantee that every downstream use is cleared by the tool.
 
-Credit line for the stills in [`character/crew/`](../character/crew/): "The Bard, The Boss, The Purser and the Proprietor light figure, Intense Finance." For The Boss alone: "The Boss and the LOVE SPAM torpedo, Intense Finance." For the final crew picture: "Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor, Intense Finance."
+Credit line for the stills in [`character/crew/`](../character/crew/): "The Bard, The Purser and the Proprietor light figure, Intense Finance." For the crew alone: "the LOVE SPAM torpedo, Intense Finance." For the final crew picture: "Admiral Sir Grobie, The Bard, The Purser and The Auditor, Intense Finance."
 
 ## Related
 

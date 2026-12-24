@@ -4,7 +4,6 @@ Grobie is a character of [INTENSE FINANCE, LLC](https://if.finance/) / [SLOPCORE
 
 - **Grobie** — MAIN BOT, Admiral, Main Teammate. ☯️
 - **The Bard** — content for [IF.FINANCE](https://if.finance/).
-- **The Boss** — stores and [SLOPCORE.ARMY](https://slopcore.army/).
 - **The Purser** — the books and the treasure, counted honestly.
 - **The Auditor** — independent check of the books for INTENSE FINANCE, LLC; reports to the Proprietor.
 - **The Proprietor** — direction, names and titles, and every final yes.

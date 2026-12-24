@@ -17,4 +17,3 @@ Status: CANON. Legacy look.
 - LEGACY_GROBIE_40.jpg: Legacy 0:40 (close-up, smile)
 
 ## Conflicts
-- Visionary's drift sheet: his SUPER VIDEO cut turns Grobie's clear glass head opaque grey mesh with orange eyes. Legacy is clear glass, gold circuits, gold eyes.

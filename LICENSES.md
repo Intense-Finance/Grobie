@@ -8,7 +8,6 @@ Every first-party file in this repository is covered by one of the licenses belo
 |---|---|---|
 | `LICENSE-CC0.txt`, `character/LICENSE.txt` | CC0 1.0 Universal (legal code + character policy) | Policy text names what the CC0 covers and what it does not (trademarks). |
 | `character/` | CC0 1.0 Universal | Character art, 4K masters, earlier stills, bible, video-kit docs, approved voice clips, WARP978 v2 lyrics and cue sheet. |
-| `character/crew/` | CC BY 4.0 | Art for The Bard, The Boss (with the LOVE SPAM torpedo), The Purser and the Proprietor light figure. Legal code: `character/crew/LICENSE-CC-BY-4.0.txt`. Excluded from the CC0 row above. The final crew picture lives in `docs/art/` under the same license. |
 | `character.json`, `PROMPT.txt` | CC0 1.0 Universal | Canonical machine-readable kit and prompt. |
 | `packs/` | Documentation is CC0 1.0; the zip files themselves are Release assets, not in git | The zips bundle CC0 character files plus a snapshot of the tools (those tool copies keep GPLv3 / MIT). |
 | `videos/` | Documentation is CC0 1.0; the approved MP4 masters are Release assets, not in git | The videos use the CC0 character and lyrics; the assembler that built them is MIT. |

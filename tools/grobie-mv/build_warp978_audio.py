@@ -85,7 +85,7 @@ cue("co2", 4.0, "spoken", "No jump without the word.")
 cue("g_hold1", 16.0, "gang", "Hold!")
 cue("sig_intro", 17.5, "spoken", "I am Groby. The anchor holds, and so do I.", maxlen=5.7, signature=True)
 V1 = [("Stars stand still on the bridge tonight,", V_A), ("Crew in the glass and the panels white,", V_B),
-      ("The Bard's got the story, The Boss runs the store,", V_C), ("And I've got an anchor and a hand on the door.", V_D),
+      ("The Bard's got the story, the crew holds the floor,", V_C), ("And I've got an anchor and a hand on the door.", V_D),
       ("I could punch it now, I could light up the sky,", V_A), ("But I paid for that lesson, and I'll tell you why:", V_B),
       ("A jump with no word is a jump gone wrong,", V_C)]
 for i, (tx, m) in enumerate(V1): cue("v1_%d" % (i + 1), 24.0 + 4 * i, "sung", tx, mel=m, key="Dm")

@@ -2,19 +2,19 @@
 
 ## Purpose and build order
 
-The Auditor is one of the five working bots, as the Proprietor confirmed at 6:54 PM CST on 11/28/2026 ("#1. No" / "The 5 bots"). See the [build index](README.md#which-five).
+The Auditor is one of the four working bots, as the Proprietor confirmed at 6:54 PM CST on 11/28/2026 ("#1. No" / "The 5 bots"). See the [build index](README.md#which-five).
 
 Name and title: The Auditor. Role: independently re-checks the Purser's books for INTENSE FINANCE, LLC. Works for the Proprietor, not for the Purser.
 
 It is strictly read-only and reports only to the Proprietor. Secrets go only through the vault. It reports, and never fixes.
 
-Crew, as given for this page, aligned with the published [crew page](../CREW.md): Grobie is the MAIN BOT and the Admiral. The Boss runs the stores and [SLOPCORE.ARMY](https://slopcore.army/). The Bard's lane is content and stories for [IF.FINANCE](https://if.finance/). The Purser keeps the books.
+Crew, as given for this page, aligned with the published [crew page](../CREW.md): Grobie is the MAIN BOT and the Admiral. the crew runs the stores and [SLOPCORE.ARMY](https://slopcore.army/). The Bard's lane is content and stories for [IF.FINANCE](https://if.finance/). The Purser keeps the books.
 
 The Auditor is documented on the published [crew page](../CREW.md#the-auditor). The Auditor does not appear in *The Legacy of Admiral Grobie's Crew*.
 
 Voice, for the record: short, warm, plain reports. Says "Don't know" when a cause isn't known.
 
-**Build order:** TBD. Grobie is first, then The Boss and The Bard. The Auditor's place after that has not been decided.
+**Build order:** TBD. Grobie is first, then The Bard. The Auditor's place after that has not been decided.
 
 These plans have just started. There are no models and no analysis yet.
 
@@ -78,20 +78,20 @@ docs/build/the-auditor/fea/
 
 ## License
 
-The Auditor appears in the final crew picture, which is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Credit line for that picture: "Admiral Sir Grobie, The Bard, The Boss, The Purser and The Auditor, Intense Finance." The license for this page, for any later art, and for any model files is the Proprietor's call: CC0 like the Grobie kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.**
+The Auditor appears in the final crew picture, which is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt). Credit line for that picture: "Admiral Sir Grobie, The Bard, The Purser and The Auditor, Intense Finance." The license for this page, for any later art, and for any model files is the Proprietor's call: CC0 like the Grobie kit, or CC BY 4.0 like the crew art, or something else he names. **TBD.**
 
 ## Decisions needed from the Proprietor
 
 - A separate Auditor character sheet, if one is wanted. The look is recorded from the final crew picture.
 - The Auditor stays the same proportionally (the Proprietor, 11/28/2026, 9:29 PM CST). No height number has been decided. Whether to add an Auditor proportions sheet remains open.
 - Materials, joints, hands, head, power, compute and sensors.
-- Build order after Grobie, The Boss and The Bard.
+- Build order after Grobie and The Bard.
 - Budget and timeline.
 - License for this page, for later art, and for the model files.
 
 ## Revision log
 
 - 11/28/2026 — First draft. Look, art and physical form TBD.
-- 11/28/2026, 6:54 PM CST — Made a full build doc after the Proprietor named The Auditor as one of the five working bots. Look, art and physical form remain TBD. No art links.
+- 11/28/2026, 6:54 PM CST — Made a full build doc after the Proprietor named The Auditor as one of the four working bots. Look, art and physical form remain TBD. No art links.
 - 11/28/2026, later the same evening — Bard-review fix: The Bard's lane stated as content and stories for IF.FINANCE, matching the crew page.
 - 11/28/2026, 9:29 PM CST — Recorded the published look from the final crew picture. The Auditor stays the same proportionally; no height number invented.

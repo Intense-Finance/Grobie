@@ -5,7 +5,7 @@
 Source video: The Legacy of Admiral Grobie's Crew (https://youtu.be/CYqdBZ4OC58). Locked: Dec 10, 2026 (CST), master per the Proprietor.
 Status: **CANON. Audi's own look, APPROVED by the Proprietor, Dec 10, 2026, 4:48 AM CST, with her 4 changes (see the 4:48 AM section below, which replaces the older Audi text).**
 
-**Audi check:** I went through the Legacy video frame by frame at 2-second sampling (Visionary's overview sheets and extracted frames). No Audi / Auditor figure appears anywhere, and the lyrics and credits do not name Audi. So there is no Legacy master for Audi.
+**Audi check:** I went through the Legacy video frame by frame at 2-second sampling (overview sheets and extracted frames). No Audi / Auditor figure appears anywhere, and the lyrics and credits do not name Audi. So there is no Legacy master for Audi.
 
 **Candidate (fallback), NOT a locked master:** the Auditor in the crew-v3b picture (superseded).
 - Pearl-gray hooded cloak and long robe.
@@ -14,7 +14,6 @@ Status: **CANON. Audi's own look, APPROVED by the Proprietor, Dec 10, 2026, 4:48
 - Collar brooch with red, amber and green stones.
 - Silver belt chain with small round seals.
 Note: on Nov 29 the Proprietor said the Auditor's look can wait; Audi's entry says "Look: TBD".
-
 
 ## LOCKED Dec 10, 2026, 3:39 AM CST: Audi's own choice (the Proprietor: "Audi can choose his new look he wants")
 - Body: slim humanoid robot, average height, steady and upright; brushed-silver plating with fine visible seams, like a well-kept instrument.

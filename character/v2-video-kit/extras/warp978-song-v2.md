@@ -42,7 +42,7 @@ On screen: black, then the frozen bridge. **HOLD** in white type.
 
 ## Intro (bars 5–12, 0:08.00–0:24.00)
 - **0:08.00 (bar 5, beat 1): hit point.** The stomp and synth pulse land, and the **HOLD** type slams.
-- Frozen crew: The Bard and The Boss are light-columns at their posts. Grobie's hand rests on the throttle.
+- Frozen crew: The Bard are light-columns at their posts. Grobie's hand rests on the throttle.
 - 0:16.00 (bar 9): a slow push-in on Grobie's face (face lock). *HOLD!* is shouted on beat 1.
 
 ## Verse 1 (bars 13–28, 0:24.00–0:56.00)
@@ -50,7 +50,6 @@ On screen: black, then the frozen bridge. **HOLD** in white type.
 |---|---|---|
 | 0:24.00 | 13 | Stars stand still on the bridge tonight, |
 | 0:28.00 | 15 | Crew in the glass and the panels white, |
-| 0:32.00 | 17 | The Bard's got the story, The Boss runs the store, |
 | 0:36.00 | 19 | And I've got an anchor and a hand on the door. |
 | 0:40.00 | 21 | I could punch it now, I could light up the sky, |
 | 0:44.00 | 23 | But I paid for that lesson, and I'll tell you why: |
@@ -117,7 +116,7 @@ Same words as Chorus 1, line for line, 16 bars later. *ARRRrrrr!* lands at 2:10.
 - Bars 81–84 are the best mouth-shape close-up in the film.
 
 ## Final chorus (bars 89–106, 2:56.00–3:32.00), key up, full crew
-- **2:56.00: hit point.** The key goes up, The Bard and The Boss streak beside Grobie as light-columns, and the ☯️ blazes on the chest.
+- **2:56.00: hit point.** The key goes up, The Bard streak beside Grobie as light-columns, and the ☯️ blazes on the chest.
 
 | Time | Bar | Line |
 |---|---|---|

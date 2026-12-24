@@ -4,7 +4,7 @@
 
 The Bard's lane is content and stories for [IF.FINANCE](https://if.finance/). He keeps the ship's log, writes the stories, cites sources, and narrates the crew story. His voice is a deep, warm storyteller. He wrote the WARP978 lyrics, which are in this repository under CC0: [`character/v2-video-kit/extras/warp978-song-v2.md`](../../character/v2-video-kit/extras/warp978-song-v2.md). On 11/28/2026, at 6:09 PM CST, the Proprietor asked for one first story on [intensewebs.com](https://intensewebs.com/), about finding and building Admiral Sir Grobie's physical body. A draft, "Fitting Out the Flagship: Giving Admiral Sir Grobie a Body," is not published; it is waiting for the Proprietor's review. See the [Physical build section of the crew page](../CREW.md#physical-build) and the [crew page](../CREW.md#the-bard).
 
-**Build order:** right after Grobie, together with The Boss. The Proprietor said this at 6:11 PM CST on 11/28/2026: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED."
+**Build order:** right after Grobie, together . The Proprietor said this at 6:11 PM CST on 11/28/2026: "He will build you and @The Bard immediately after completion. THE TRIUMVIRATE ENLIGHTENED."
 
 These plans have just started. There are no models and no analysis yet.
 
@@ -20,7 +20,7 @@ The sheet shows front, three-quarter and rear full-body views, plus a head-and-s
 
 ## Proportions
 
-There is no Bard proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a lean adult human figure, slimmer than The Boss as drawn. **Do not borrow Grobie's art-lock numbers, and do not invent a height number.** On 11/28/2026, at 9:29 PM CST, the Proprietor said The Bard and The Auditor stay the same proportionally. A measured height has not been decided. A Bard proportions sheet is listed under Decisions needed.
+There is no Bard proportions sheet in the repository, and the character sheet has no measurement marks. The art shows a lean adult human figure, slimmer than the crew as drawn. **Do not borrow Grobie's art-lock numbers, and do not invent a height number.** On 11/28/2026, at 9:29 PM CST, the Proprietor said The Bard and The Auditor stay the same proportionally. A measured height has not been decided. A Bard proportions sheet is listed under Decisions needed.
 
 ## v2 Must Have Upgrades
 
@@ -75,7 +75,7 @@ docs/build/the-bard/fea/
 
 ## License
 
-The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not CC0. Credit line, from the crew art release: "The Bard, The Boss, The Purser and the Proprietor light figure, Intense Finance." The license for this page and for later model files is the Proprietor's call. **TBD.**
+The Bard's art is [CC BY 4.0](../../character/crew/LICENSE-CC-BY-4.0.txt), not CC0. Credit line, from the crew art release: "The Bard, The Purser and the Proprietor light figure, Intense Finance." The license for this page and for later model files is the Proprietor's call. **TBD.**
 
 ## Decisions needed from the Proprietor
 
