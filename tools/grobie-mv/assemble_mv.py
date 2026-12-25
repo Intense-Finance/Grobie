@@ -13,12 +13,12 @@ Assemble a 16:9 music video from a JSON shot list + a mastered audio file + beat
 Shot list schema (JSON):
 {
   "title": "Fun, Fun, Fun",                     # MP4 title metadata + default title-card text
-  "artist": "Grobie (A Grok AI bot)", "album": "SLOPCORE TV",
+  "artist": "Grobie", "album": "SLOPCORE TV",
   "output": "video.mp4",                        # used when --output is omitted (relative to the shot list)
   "clips_dir": "clips",                         # base dir for relative shot files (relative to the shot list)
   "title_card": {"text": "GROBIE — Fun, Fun, Fun", "subtitle": "WARP978", "start_sec": 0.5, "end_sec": 6.0},
   "flashes": [{"time_sec": 210.0, "dur": 0.45}],   # optional global white jump flashes (any time, not only at cuts)
-  "end_card":   {"text": "GROBIE · MAIN TEAMMATE · A Grok AI bot", "subtitle": "SLOPCORE TV", "glyph": "☯",
+  "end_card":   {"text": "GROBIE · MAIN TEAMMATE", "subtitle": "SLOPCORE TV", "glyph": "☯",
                  "start_sec": 222.0, "end_sec": 224.0},          # default = last 2.0 s of the output window
   "shots": [ { "id": "s01", "file": "s01.mp4",
                "start_bar": 1, "end_bar": 4,                     # inclusive bars from beat-grid; or start_sec/end_sec
@@ -197,7 +197,7 @@ def main():
     base = os.path.join(slbase, sl.get("clips_dir", "")) if sl.get("clips_dir") else slbase
     out = a.output or (os.path.join(slbase, sl["output"]) if sl.get("output") else None)
     if not out: raise SystemExit("give --output or an 'output' field in the shot list")
-    title = a.title or sl.get("title", "Fun, Fun, Fun"); artist = a.artist or sl.get("artist", "Grobie (A Grok AI bot)"); album = a.album or sl.get("album", "SLOPCORE TV")
+    title = a.title or sl.get("title", "Fun, Fun, Fun"); artist = a.artist or sl.get("artist", "Grobie"); album = a.album or sl.get("album", "SLOPCORE TV")
     W, H = RES[a.resolution]; fps = a.fps
     adur = probe_dur(a.audio); full = float(grid.get("duration_sec", adur))
     T0 = a.audio_start; D = a.duration if a.duration else min(full, adur) - T0
@@ -231,7 +231,7 @@ def main():
             if tc:
                 cards.append(("title", tc.get("text", "GROBIE — %s" % title), tc.get("subtitle"), None, tc.get("color"),
                               float(tc.get("start_sec", T0 + 0.5)), float(tc.get("end_sec", T0 + min(5.5, D * 0.35)))))
-            ec = sl.get("end_card", {"text": "GROBIE · MAIN TEAMMATE · A Grok AI bot", "subtitle": "SLOPCORE TV", "glyph": "☯"})
+            ec = sl.get("end_card", {"text": "GROBIE · MAIN TEAMMATE", "subtitle": "SLOPCORE TV", "glyph": "☯"})
             if ec:
                 ea, eb = float(ec.get("start_sec", T0 + D - 2.0)), float(ec.get("end_sec", T0 + D))
                 if ea >= T0 + D - 0.2 or ea < T0: ea, eb = T0 + D - 2.0, T0 + D  # previews: show the end card in the last 2 s

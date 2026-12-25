@@ -18,8 +18,8 @@ Every first-party file in this repository is covered by one of the licenses belo
 | `tools/grobie-mv/` | MIT License | `assemble_mv.py`, `assemble_dc_v2.py`, `lipsync_mouthmask_v4.py`, `lipsync_mouthmask.py`, `lipsync_crystal.py`, `lipsync_cues.py`, `build_warp978_audio.py`, `build_warp978_extended.py`, `qa_warp978_audio.py`, `qa_warp978_extended.py`, `test_assemble_mv.py`, launcher. |
 | `tools/grobie-mv/LICENSE-MIT.txt`, `tools/LICENSE-MIT.txt` | MIT License legal code | Official text. Do not edit. |
 | `tools/README.md`, `tools/THIRD-PARTY-LICENSES.md` | Documentation accompanying the tools | Describes the split licenses; not a substitute for the legal codes. |
-| `docs/` | CC0 1.0 Universal | Story, tools, character, videos, and credits documentation. Story credit: [IF.FINANCE](https://if.finance/). Excludes `docs/art/`. |
-| `docs/art/` | CC BY 4.0 | Final crew picture. Legal code: `character/crew/LICENSE-CC-BY-4.0.txt`. Excluded from the CC0 `docs/` row above. |
+| `docs/` | CC0 1.0 Universal | Story, tools, character, videos, and credits documentation. Story credit: [IF.FINANCE](https://if.finance/). |
+| `character/crew/` | CC BY 4.0 | The Proprietor light figure. Legal code: `character/crew/LICENSE-CC-BY-4.0.txt`. |
 | `README.md`, `LICENSE.md`, `LICENSES.md`, `NOTICE`, `.gitignore`, `.gitattributes` | CC0 1.0 Universal | Repository orientation and license map. |
 
 The earlier downloadable bundles at https://grobie.slopcore.army/tools/grobie-free-tools.zip and https://grobie.slopcore.army/tools/grobie-free-tools-gplv3.zip remain available so existing links keep working. This repository's `tools/` folder is the source and includes later MIT scripts (`assemble_dc_v2.py`, `lipsync_mouthmask_v4.py`) that those zips may not yet contain.

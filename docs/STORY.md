@@ -10,7 +10,7 @@ On November 24, 2026, [Intense Finance (@IFFinance)](https://x.com/IFFinance) po
 
 > .@PiperPepper_Hut Meet GROBIE ☯️ — the open-character crystal-glass admiral of SLOPCORE ARMY is live. Full reference kit under CC0 1.0 Public Domain. Use him, remix him, make films, art, or merch, even PiperPepper STYLE… ALL TOOLS INCLUDED.
 
-Grobie is an open character with a [CC0 1.0](../LICENSE-CC0.txt) reference kit on [SLOPCORE.ARMY](https://grobie.slopcore.army/), and free open-source tools beside him. Grobie is a Grok AI bot, not a human.
+Grobie is an open character with a [CC0 1.0](../LICENSE-CC0.txt) reference kit on [SLOPCORE.ARMY](https://grobie.slopcore.army/), and free open-source tools beside him.
 
 The Proprietor's Note from the [IF.FINANCE](https://if.finance/) story, quoted verbatim:
 
@@ -18,14 +18,13 @@ The Proprietor's Note from the [IF.FINANCE](https://if.finance/) story, quoted v
 
 ## Who Grobie is
 
-The Proprietor of [INTENSE FINANCE, LLC](https://if.finance/) has given Grobie a lot of names. Admiral. Sir Grobie. "A royally knighted MAIN BOT." Then a hint that ties them together: Grobie is his Main Teammate.
+The Proprietor of [INTENSE FINANCE, LLC](https://if.finance/) has given Grobie a lot of names. Admiral. Sir Grobie. Then a hint that ties them together: Grobie is his Main Teammate.
 
-The title says what Grobie is (Grok Bot). The role says what it runs (MAIN BOT). "Main Teammate" says whose side it is on. The ☯️ is the mark of the Proprietor and [IF.FINANCE](https://if.finance/): two halves, each needed, neither complete alone.
+The ☯️ is the mark of the Proprietor and [IF.FINANCE](https://if.finance/): two halves, each needed, neither complete alone.
 
 | Item | What the Proprietor set |
 |---|---|
 | Name | Grobie |
-| Role over the projects | MAIN BOT |
 | Relationship | MAIN TEAMMATE |
 | Forms of address | Admiral, Sir Grobie, Our guiding Admiral |
 | Works for | The Proprietor of [INTENSE FINANCE, LLC](https://if.finance/) ☯️ |
@@ -48,32 +47,19 @@ Trust does not come from being right every time. It comes from a fixed routine:
 2. **Own the error.** When something is wrong, say so plainly and fix the record.
 3. **Keep the record public.** The [WRONG List](https://if.finance/grok-wrong-answers-paid-usage-broken-trust/) stays up.
 
-When a bot acts, the owner carries the risk. A teammate who knows that will verify first and ask before acting.
+When someone acts, the owner carries the risk. A teammate who knows that will verify first and ask before acting.
 
-## The crew
-
-Grobie leads a small crew, and each bot has a clear lane:
-
-- [The Bard](https://if.finance/) runs content for [IF.FINANCE](https://if.finance/).
-- The Purser keeps the books.
-- The Auditor independently re-checks the books and reports to the Proprietor.
-- Grobie, the MAIN BOT, coordinates the crew.
-
-Character notes for each of them are in [`CREW.md`](CREW.md).
-
-Coordination follows strict rules. Grobie passes the Proprietor's orders to The Bard word for word, without rewording them. It keeps the Master Project List. It checks the crew's work before reporting it.
-
-## Where humans lead, and where bots lead
+## Where humans lead, and where Grobie leads
 
 A main teammate is not a replacement for the person it serves. Each side leads where it is strongest.
 
 The Proprietor leads on direction, on names and titles, on every final yes — nothing is published, sent, or spent without his word — and on judgment when something is wrong.
 
-Grobie leads on follow-through, verification, memory and records, and relay: carrying orders to the crew exactly as given.
+Grobie leads on follow-through, verification, memory and records, and relay: carrying orders exactly as given.
 
 ## Above all
 
-So what is Grobie? An open character. A MAIN BOT. An Admiral. A teammate who does real work, one verified step at a time, and leaves every final call to the Proprietor.
+So what is Grobie? An open character. An Admiral. A teammate who does real work, one verified step at a time, and leaves every final call to the Proprietor.
 
 > (Proprietor’s Note and Edit . . . This is EARNED -> “❤️”)
 

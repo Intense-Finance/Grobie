@@ -24,7 +24,7 @@ JPEG locks have a PNG master with the suffix `-4k.png`. Square sources were scal
 | `audio/grobie-tv-match-v2-signature-line.mp3` | — | 248,937 | `2fa09c5d8e1fd7d6e59f5bc39f04e5ba` | WIP alternate voice target — SLOPCORE TV style v2, not yet owner-reviewed (approved signature voice is primary) |
 | `audio/grobie-tv-match-v2-welcome.mp3` | — | 219,471 | `b1f6b233a5c2bd508b85fb24ca72fd66` | WIP alternate voice target — SLOPCORE TV style v2 welcome, not yet owner-reviewed (approved signature voice is primary) |
 | `extras/warp978-cue-sheet-v2.csv` | — | 752 | `d53a5d8094613fb200f0df5fa78b1e6f` | EXTRAS — WARP978 v2 machine-readable cue sheet (CC0 1.0 Universal) |
-| `extras/warp978-song-v2.md` | — | 9,128 | `be190f99f5d83dc35d71e1a79fe7664c` | EXTRAS — WARP978 v2 lyrics, written by The Bard (CC0 1.0 Universal) |
+| `extras/warp978-song-v2.md` | — | 8,830 | `f051b2859f7e01d7ae7dfe5d20153057` | EXTRAS — WARP978 v2 lyrics (CC0 1.0 Universal) |
 | `grobie-character-sheet-v2-4k.png` | 3840x2160 | 4,453,335 | `1f291a93a244e61bd7c8f408ba037f85` | 4K master of the v2 character sheet (3840x2160) |
 | `grobie-character-sheet-v2.jpg` | 1920x1080 | 520,241 | `82df11a38440136481d67a80f4c97921` | CANONICAL — LEAD master character sheet v2 (studio composite of the locked looks, palette, specs, and extras) |
 | `grobie-cyber-mech-v1-4k.png` | 3840x2160 | 5,747,666 | `8ce08b26d5b741891b0994e6a88b8a48` | 4K master of the Cyber-Mech Direction still (interpolated resize) |

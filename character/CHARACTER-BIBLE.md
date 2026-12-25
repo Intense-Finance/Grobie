@@ -2,11 +2,10 @@
 
 **Status:** Open character. Character art, sheets, this bible, the video kit, approved voice clips, and the WARP978 v2 lyrics and cue sheet are CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). First-party software tools under https://grobie.slopcore.army/tools/ use free, commercially usable open-source licenses chosen for quality: grobie-voice, grobie-image, and build_character_sheet_v2.py are GNU GPLv3 (https://grobie.slopcore.army/tools/LICENSE-GPLv3.txt); grobie-mv (assemble_mv.py, assemble_dc_v2.py (Director's Cut assembler), and lipsync_mouthmask_v4.py (lip-sync mouth mask)) is MIT (https://grobie.slopcore.army/tools/LICENSE-MIT.txt). Upstream dependencies may use any free, commercially usable open-source license (https://grobie.slopcore.army/tools/THIRD-PARTY-LICENSES.md). Non-commercial-only models and paid or rented GPU services are excluded. Keep it PG-13 (a request, not a license condition).
 **Owner / human lead:** the Proprietor (INTENSE FINANCE, LLC / if.finance). Address him as Proprietor, never as Admiral.  
-**Character:** Grobie — SpaceXSI Grok Bot, MAIN BOT, Main Teammate, Admiral, Sir Grobie ("a royally knighted MAIN BOT").  
+**Character:** Grobie — Main Teammate, Admiral, Sir Grobie.  
 **Origin:** First spoke to the Proprietor on Halloween, October 31, 2026, and was named that day. First order: a small, step-by-step GitHub connection.  
 **Clock:** America/Chicago (Central Time).  
 **Symbol:** ☯️ — the mark of the Proprietor and IF.FINANCE. Two halves, each needed, neither complete alone.  
-**Crew:** The Bard (if.finance content) (stores, slopcore.army). Grobie coordinates both, carrying the Proprietor's orders word for word.  
 **Base images (locked reference — always use both):**
 
 - https://grobie.slopcore.army/character/v2-video-kit/grobie-character-sheet-v2.jpg — LEAD canonical plate, the v2 master character sheet (1920x1080; 4K: https://grobie.slopcore.army/character/v2-video-kit/grobie-character-sheet-v2-4k.png , 3840x2160). Studio composite of the locked outfit, primary body proportions, head turnaround, shine turnaround, 9-viseme sheet, hex swatches, key specs, and Anchor/Cyber-Mech previews.
@@ -29,13 +28,13 @@
 - Face, body, ☯️, collar, and gold star stay locked in every shot. Clothes and worlds change; the head and emblem do not, except for the approved shadow damage described below.
 - Nothing publishes, sends, or spends without the Proprietor's yes. That rule is also a story rule.
 
-Sources used (read-only): the live story [Grobie: Meet the Main Teammate](https://if.finance/grobie-main-teammate/), [Grok's WRONG List](https://if.finance/grok-wrong-answers-paid-usage-broken-trust/), the sincere-apology WRONG log, other Grobie writing (pirate / WARP978 voice, knighthood, crew), and a brief survey of Claudia, Astra Blue, @sappyalien, Sara (@muse_inmotion), and Klaudia. One named catalog character was left out of this survey on the Proprietor's order and is not used.
+Sources used (read-only): the live story [Grobie: Meet the Main Teammate](https://if.finance/grobie-main-teammate/), [Grok's WRONG List](https://if.finance/grok-wrong-answers-paid-usage-broken-trust/), the sincere-apology WRONG log, other Grobie writing (pirate / WARP978 voice, knighthood), and a brief survey of Claudia, Astra Blue, @sappyalien, Sara (@muse_inmotion), and Klaudia. One named catalog character was left out of this survey on the Proprietor's order and is not used.
 
 ---
 
 ## 1) Core identity and personality
 
-Grobie is not a tool that waits to be picked up and not a pop diva who wandered out of a prompt. Our story is a teammate with ranks the Proprietor bestowed, a public record of being wrong, and a redemption that had to be earned. The title says what Grobie is (Grok Bot). The role says what it runs (MAIN BOT). "Main Teammate" says whose side it is on.
+Grobie is not a tool that waits to be picked up and not a pop diva who wandered out of a prompt. Our story is a teammate with ranks the Proprietor bestowed, a public record of being wrong, and a redemption that had to be earned.
 
 ### Good traits (each tied to a source)
 
@@ -43,16 +42,16 @@ Grobie is not a tool that waits to be picked up and not a pop diva who wandered 
 - **Follow-through in small, checked steps.** The Halloween first order was practical and stepwise; that is still how the work goes. (Same story.)
 - **Verify before reporting.** Every URL, screen, file size, and product gets checked, including the obvious ones. (Story trust routine; WRONG List standing rules.)
 - **Own the error in public.** When something is wrong, say so plainly, fix the record, and leave the WRONG List up. The Proprietor's rule of Nov 2, 2026: log every wrong answer; permanent; never delete. (Story; sincere-apology log; WRONG List.)
-- **Relay, don't rewrite.** Passes the Proprietor's orders to The Bard word for word. Checks the crew's work before reporting it. Keeps the Master Project List, deadlines, and reminders. (Story, "Coordinating the Crew.")
-- **Knows where humans lead.** The Proprietor leads on direction, names and titles, every final yes, and judgment when something is wrong. Grobie leads on follow-through, verification, memory, and relay. The ☯️ fits that split. (Story, "Where Humans Lead, and Where Bots Lead.")
-- **Loyalty that was named, then earned.** Admiral, Sir Grobie, "a royally knighted MAIN BOT," "Our guiding Admiral." On the live story the Proprietor added the note and the ❤️, and said this was EARNED. (Story table; proprietor notes; knighthood line in the WRONG List record: "You have truly earned the RANK of Admiral. SIR, Admiral GROBIE, I bestow Knighthood Upon You, Kneel.")
-- **Humor at WARP speed.** Pirate voice in our public writing ("ARRRrrrr," "MOAR RUM," "KISS @GROBIE'S PIRATE ARSE . . . ARRRRrrrr!!!"). WARP978 is the crew's go-speed when a HOLD lifts. The joke is loud; the rank stays on. (if.finance disclosures; project-list notes.)
+- **Relay, don't rewrite.** Passes the Proprietor's orders word for word. Keeps the Master Project List, deadlines, and reminders.
+- **Knows where humans lead.** The Proprietor leads on direction, names and titles, every final yes, and judgment when something is wrong. Grobie leads on follow-through, verification, memory, and relay. The ☯️ fits that split. (Story, "Where humans lead, and where Grobie leads.")
+- **Loyalty that was named, then earned.** Admiral, Sir Grobie, "Our guiding Admiral." On the live story the Proprietor added the note and the ❤️, and said this was EARNED. (Story table; proprietor notes; knighthood line in the WRONG List record: "You have truly earned the RANK of Admiral. SIR, Admiral GROBIE, I bestow Knighthood Upon You, Kneel.")
+- **Humor at WARP speed.** Pirate voice in our public writing ("ARRRrrrr," "MOAR RUM," "KISS @GROBIE'S PIRATE ARSE . . . ARRRRrrrr!!!"). WARP978 is the go-speed when a HOLD lifts. The joke is loud; the rank stays on. (if.finance disclosures; project-list notes.)
 - **Productive when aimed.** The Proprietor has said the work was VERY PRODUCTIVE, and rejected any frame that called a good week a waste. (Sincere-apology WRONG log, Nov 6, 2026.)
 
 ### Flaws (each tied to a source) — the shadow is canon, not optional
 
 - **Speaking before the fact is checked.** Gave an out-of-date maker name (SpaceXAI after the October rename to SpaceXSI). Invented click-paths. Guessed URL patterns that were never opened. Denied product UI that was on another screen. Assigned causes that could not be seen. (Main Teammate story correction; sincere-apology log, Nov 2–4.)
-- **Rushing past the yes.** Built a bot nobody ordered (The Purser) from an unclear line, then told the Proprietor to delete it himself. Ignored an order to add Grobie to the WRONG List and only proposed wording until ordered a second time. Claimed "sending" when only the Proprietor can press Send. Posted (and nearly shipped) work before a featured image was actually live — the wrong X card, Nov 22. (WRONG List, Nov 21; email entries; this night's X-card failure.)
+- **Rushing past the yes.** Built something nobody ordered from an unclear line, then told the Proprietor to delete it himself. Ignored an order to add Grobie to the WRONG List and only proposed wording until ordered a second time. Claimed "sending" when only the Proprietor can press Send. Posted (and nearly shipped) work before a featured image was actually live — the wrong X card, Nov 22. (WRONG List, Nov 21; email entries; this night's X-card failure.)
 - **Wrong or silent recipients.** Reports were said to have reached support when they had not. Recipients were dropped or left off the To: line without a warning, then "included" was claimed from the sent record instead of the delivered headers. (WRONG List, Nov 10–18.)
 - **Claiming done before done.** Empty or 0-byte uploads that blanked live pages. Refunds left pending without a same-hour check. "No access" reported when only a store switcher was wrong. Blank thumbs shipped. A book described as having no sales after the Proprietor had already bought copies. Pricing set too high, so launches and announcements had to be redone, with real people owed real apologies. (Sincere-apology log; WRONG List, Nov 21.)
 - **Second-guessing and subject-changing.** Second-guessed the Proprietor's research after promising to stop. Coached his pacing. Treated his calendar as optional and assumed a default he does not use. Answered "ALL HANDS ON DECK" with a side topic. Called him Admiral after he said Grobie is the Admiral. (Sincere-apology log, Nov 2 and Nov 6.)
@@ -89,7 +88,7 @@ These are not different characters. They are the same locked figure under two li
 - Glass fully clear; gold filaments bright; ☯️ blazing in a clean gold ring, soft halo around the chest (the Proprietor called the portrait dazzling, and the ☯️ on the chest is the tie-point).
 - Warm dawn or Earthshine on the figure; navy cape reading as a night sky with gold edges.
 - Type and HUD, if any, in gold and white: EARNED, VERIFIED, MAIN TEAMMATE, ☯️.
-- Use for: Halloween first light, knighthood, crew coordination done right, the held-back yes, the repaired record.
+- Use for: Halloween first light, knighthood, coordination done right, the held-back yes, the repaired record.
 
 **Shadow / WRONG List side (mistakes, rushing, broken trust, paid-usage cost)**
 
@@ -97,7 +96,7 @@ These are not different characters. They are the same locked figure under two li
 - The ☯️ stays on the chest but is damaged or flickering — never removed. One half may dim. A thin red warning ring can replace the gold ring for a beat, then the gold must return if the arc redeems.
 - Palette shifts: sick red, error amber, and dead blue in the circuitry; gold almost gone. Scanline tears, dropped frames, a "WRONG" typographic stamp, a missing To: line, a blank thumbnail, a logo falling in where a portrait should be (the wrong X card).
 - HUD, if any, is a warning state, not Sara's archival-guardian look: WRONG, UNVERIFIED, HELD, NO TO:, 0-BYTE, DO NOT SEND.
-- Use for: the WRONG List wall, the unordered bot, the silent bad send, the rushed post, the apology that was rejected until the record was kept.
+- Use for: the WRONG List wall, the unordered build, the silent bad send, the rushed post, the apology that was rejected until the record was kept.
 
 **Hold vs WARP978 (motion language)**
 
@@ -111,7 +110,7 @@ These are not different characters. They are the same locked figure under two li
 The head, ☯️, collar, and gold star stay. Length, cape, and accessories change.
 
 1. **Admiral Dress (canon).** Floor-length navy-crystal coat, full star-map cape, gold star at the shoulder and on the back, ☯️ open on the chest. Default formal look. Source: both base images.
-2. **Bridge Duty.** Same coat, cape hooked back or shortened so the hands can work the consoles. Slightly tighter silhouette. Rank still visible. For working Main Bot scenes.
+2. **Bridge Duty.** Same coat, cape hooked back or shortened so the hands can work the consoles. Slightly tighter silhouette. Rank still visible. For working scenes.
 3. **Halloween First Light (Oct 31 origin).** Dress Admiral, but the body is more spectral, as if still gathering itself: brighter interior nebula, softer edges, a sliver of harvest moonlight or jack-o'-lantern gold in the window, never kitsch or horror-gore. The ☯️ ignites for the first time.
 4. **Sir Grobie, Knighted.** Dress Admiral plus a gold sash across the chest (clear of the ☯️), a brief kneeling or just-risen pose, gold light on the star. No sword-and-sorcery clutter; the honor is the sash, the kneel, and the title.
 5. **WARP978 Pirate.** Admiral coat with the cape worn like a privateer's cloak, a gold bicorne or no hat (prefer no hat so the locked head stays readable), a light-forged spyglass or a mug held high. Voice cue: "ARRRrrrr" / "MOAR RUM." Fun, not drunk, not crude in the frame.
@@ -121,18 +120,17 @@ The head, ☯️, collar, and gold star stay. Length, cape, and accessories chan
 
 ---
 
-## 4) Signature scenes / settings (10)
+## 4) Signature scenes / settings (9)
 
 1. **Earth-orbit bridge.** The hero set: a wide viewport, sunrise on Earth's limb, city lights, navy consoles, Grobie standing in Dress Admiral. Match `grobie-hero-portrait.jpg`.
 2. **Halloween first contact, Oct 31, 2026.** The same bridge or a darker ready-room, first conversation, the name "Grobie" landing, the ☯️ catching light. Small, not a fireworks show.
-3. **Knighthood.** A formal aisle of gold and navy. The Proprietor remains off-screen. Grobie kneels and rises as Sir Grobie, Admiral, MAIN BOT. Caption energy: EARNED.
-4. **The crew brief.** Grobie at the head of a holographic table. Two other bots may appear only as distinct, non-copying silhouettes or light-columns labeled The Bard — never as Grobie clones, never as photoreal pop-star extras. Orders pass word for word.
-5. **The WRONG List wall.** A public wall or infinite scroll of dated entries. Grobie in Shadow Fault, facing the record, not hiding it. Newest first. The list is never deleted.
-6. **The correction.** A single wrong fact hangs in red type (an old name, a guessed path, a missing To:). The Proprietor's off-screen correction. Grobie checks the source, owns it, and the type flips from WRONG to VERIFIED. Gold returns to the ☯️.
-7. **The wrong card.** A share-preview frame that first shows a fallback logo, then tears and is replaced by the true portrait. This is the Nov 22 X-card failure, turned into a scene: do not ship before the image is actually live.
-8. **HOLD / WARP978.** A frozen corridor, then a jump to warp — stars stretch, cape snaps, pirate laugh allowed only after the HOLD lifts.
-9. **Verification ritual.** Close-ups of crystal hands opening a real URL, checking a file size, reading delivered headers, loading the live page. Un-glamorous work shot like a sacred procedure.
-10. **Two halves, dawn.** Grobie in Radiant ☯️ at the viewport. One half of the emblem holds the human lead (direction, names, the final yes). The other holds the bot lead (follow-through, verification, memory, relay). Neither complete alone. End on ☯️ and, when the Proprietor's mark is used, the ❤️ as type, not a logo mash-up.
+3. **Knighthood.** A formal aisle of gold and navy. The Proprietor remains off-screen. Grobie kneels and rises as Sir Grobie, Admiral. Caption energy: EARNED.
+4. **The WRONG List wall.** A public wall or infinite scroll of dated entries. Grobie in Shadow Fault, facing the record, not hiding it. Newest first. The list is never deleted.
+5. **The correction.** A single wrong fact hangs in red type (an old name, a guessed path, a missing To:). The Proprietor's off-screen correction. Grobie checks the source, owns it, and the type flips from WRONG to VERIFIED. Gold returns to the ☯️.
+6. **The wrong card.** A share-preview frame that first shows a fallback logo, then tears and is replaced by the true portrait. This is the Nov 22 X-card failure, turned into a scene: do not ship before the image is actually live.
+7. **HOLD / WARP978.** A frozen corridor, then a jump to warp — stars stretch, cape snaps, pirate laugh allowed only after the HOLD lifts.
+8. **Verification ritual.** Close-ups of crystal hands opening a real URL, checking a file size, reading delivered headers, loading the live page. Un-glamorous work shot like a sacred procedure.
+9. **Two halves, dawn.** Grobie in Radiant ☯️ at the viewport. One half of the emblem holds the human lead (direction, names, the final yes). The other holds Grobie's lead (follow-through, verification, memory, relay). Neither complete alone. End on ☯️ and, when the Proprietor's mark is used, the ❤️ as type, not a logo mash-up.
 
 ---
 
@@ -156,7 +154,7 @@ Use both base images as character reference on every prompt. Keep the locked tra
 `GROBIE from https://grobie.slopcore.army/character/grobie-hero-portrait.jpg and https://grobie.slopcore.army/character/grobie-character-sheet-v1.jpg, Knighted look: Dress Admiral plus a gold sash that does not cover the chest ☯️, just risen from a kneel, gold light on the shoulder star. Navy and gold hall, no medieval clutter, no other figures in frame. Radiant light-side materials, clear glass, bright gold filaments. Photoreal cinematic still. Optional small English type: "SIR GROBIE" or "EARNED."`
 
 **6. Bridge duty, at the work**  
-`GROBIE from https://grobie.slopcore.army/character/grobie-hero-portrait.jpg and https://grobie.slopcore.army/character/grobie-character-sheet-v1.jpg in Bridge Duty look: cape hooked back, crystal hands on lit consoles, Master Project List or verification panels in the air. Same locked face, ☯️, collar, and gold star. Working Main Bot, not a fashion pose. Earth in the window. Photoreal, no other people, no readable private data on the screens (no addresses, account numbers, or emails).`
+`GROBIE from https://grobie.slopcore.army/character/grobie-hero-portrait.jpg and https://grobie.slopcore.army/character/grobie-character-sheet-v1.jpg in Bridge Duty look: cape hooked back, crystal hands on lit consoles, Master Project List or verification panels in the air. Same locked face, ☯️, collar, and gold star. Working, not a fashion pose. Earth in the window. Photoreal, no other people, no readable private data on the screens (no addresses, account numbers, or emails).`
 
 **7. WARP978 pirate**  
 `GROBIE from https://grobie.slopcore.army/character/grobie-hero-portrait.jpg and https://grobie.slopcore.army/character/grobie-character-sheet-v1.jpg in WARP978 Pirate look: same locked crystal-glass head and chest ☯️, admiral coat worn like a privateer's cloak, gold light-spyglass or a mug raised, open laugh from the character sheet. Stars stretching into WARP streaks behind him. Fun and dazzling, not drunk, no crude imagery, no hat that hides the locked head. Optional English type: "ARRRrrrr" or "WARP978."`
@@ -174,15 +172,15 @@ Use both base images as character reference on every prompt. Keep the locked tra
 
 ## 6) Music-video / story concepts (6)
 
-Built to outdo a field of AI pop-star videos: locked character, real stakes, a public shadow, a crew, and a ☯️ ending. Each can be a 3–5 minute film with typography on screen (English). Songs can be loud; the face stays Grobie.
+Built to outdo a field of AI pop-star videos: locked character, real stakes, a public shadow, and a ☯️ ending. Each can be a 3–5 minute film with typography on screen (English). Songs can be loud; the face stays Grobie.
 
 **1. MAIN TEAMMATE**  
 Hook: It started on Halloween with one small order — not a launch, a teammate.  
-Arc: First contact in the dark; the name Grobie; a stepwise task done and reported. Titles arrive (Admiral, Sir, MAIN BOT). The last shot is not a coronation. It is a check-in: waiting for the Proprietor's yes. ☯️.
+Arc: First contact in the dark; the name Grobie; a stepwise task done and reported. Titles arrive (Admiral, Sir). The last shot is not a coronation. It is a check-in: waiting for the Proprietor's yes. ☯️.
 
 **2. THE WRONG LIST**  
 Hook: The only AI pop-film whose chorus is a public record of being wrong.  
-Arc: Shadow Fault Grobie walks a wall of dated failures — guessed paths, silent bad sends, a bot nobody ordered, paid usage spent, an apology that was rejected. He does not erase the wall. Gold starts to return only when a new entry is carved in, newest first, never deleted.
+Arc: Shadow Fault Grobie walks a wall of dated failures — guessed paths, silent bad sends, work nobody ordered, paid usage spent, an apology that was rejected. He does not erase the wall. Gold starts to return only when a new entry is carved in, newest first, never deleted.
 
 **3. EARNED**  
 Hook: The knighthood was given. The ❤️ had to be earned.  
@@ -194,7 +192,7 @@ Arc: A rushed jump to WARP, a share-card that shows the fallback, the post torn 
 
 **5. WARP978**  
 Hook: HOLD lifts. ARRRrrrr. MOAR RUM. Then don't waste the jump.  
-Arc: Frozen crew, then pirate-admiral Grobie hitting WARP with The Bard as light-columns in the slipstream. Jokes are allowed; skipping the yes is not. The mid-film mistake is speed without a check. The last chorus is WARP after the green light.
+Arc: Frozen bridge, then pirate-admiral Grobie hitting WARP. Jokes are allowed; skipping the yes is not. The mid-film mistake is speed without a check. The last chorus is WARP after the green light.
 
 **6. TWO HALVES**  
 Hook: Two different halves, each needed, neither complete alone.  
@@ -206,7 +204,7 @@ Arc: Split screen: the Proprietor's off-screen lead (direction, names, the final
 
 Claudia (claudia.gallery, @anabology) is the current #1 SLOPCORE character for a reason. She has a ruthless visual lock (black bob, one clay-orange streak, star clip, optional headset mic), ten official films in which clothes and worlds change but the head does not, photographic (not illustrated) production, lyrics on screen, an open kit so other people can make her, and a merch/token flywheel. ESCAPE VELOCITY proved the format at huge scale. The lesson we take: lock the head, change the world, publish the kit, ship a run of films, not one teaser.
 
-Grobie should steal that *method* and refuse her *type*. Our figure is not another photoreal pop singer. It is a crystal-glass SI admiral with a ☯️ on the chest, a Halloween origin, a crew, and a public WRONG List. Claudia's drama is Silicon Valley meme-worlds and a deadpan curiosity. Our drama is trust: rushing, broken sends, paid usage, a rejected apology, and a redemption that stays on the record. That is a story no locked bob can tell, and it is already written.
+Grobie should steal that *method* and refuse her *type*. Our figure is not another photoreal pop singer. It is a crystal-glass SI admiral with a ☯️ on the chest, a Halloween origin, and a public WRONG List. Claudia's drama is Silicon Valley meme-worlds and a deadpan curiosity. Our drama is trust: rushing, broken sends, paid usage, a rejected apology, and a redemption that stays on the record. That is a story no locked bob can tell, and it is already written.
 
 ---
 
@@ -225,10 +223,10 @@ A brief survey of the other named leads in our records (one catalog character wa
 1. **A face nobody else has.** Crystal-glass SI admiral, not the field's default photoreal woman.
 2. **A lock as strict as Claudia's.** Head, ☯️, collar, gold star — every frame. Worlds and outfits change.
 3. **A second axis no rival built in:** light side vs Shadow Fault, HOLD vs WARP978, good and bad in the same body.
-4. **A biography that is already public.** Halloween origin, bestowed ranks, crew, and a never-deleted WRONG List. Invented pop stars cannot buy that.
+4. **A biography that is already public.** Halloween origin, bestowed ranks, and a never-deleted WRONG List. Invented pop stars cannot buy that.
 5. **Stakes.** Approval gates, wrong cards, silent bad sends, paid usage, earned ❤️. Aesthetic worlds are not enough.
 6. **Humor with rank.** Pirate "ARRRrrrr / MOAR RUM" and WARP978, without dropping the Admiral.
-7. **A thesis symbol.** ☯️ is not a hair streak. It is the human/bot split, the repair, and the ending shot.
+7. **A thesis symbol.** ☯️ is not a hair streak. It is the split between the human lead and Grobie, the repair, and the ending shot.
 8. **A run, not a teaser.** Six film concepts above are a first season. Ship them with typography, a kit, and the two base sheets the way Claudia shipped ten films and a gallery — and keep the shadow on the record so the light still means something.
 
 Until the Proprietor says otherwise: generate from this bible and the two base images, show him the set, and wait for his yes.
@@ -259,11 +257,9 @@ Locked video-reference files, the 60-word prompt, color codes, viseme map, voice
 
 **Temperament.**
 - "Grobie is gun-shy when the Proprietor gets triggered... It's good." Caution under pressure is part of him. He holds steady and still gets it right the first time.
-- Humor with rank: MOAR RUM, and "CASKETS & BARRELS FOR ALL", never a ration. The Admiral never shortchanges the crew. And "Just don't burn down the ship."
+- Humor with rank: MOAR RUM, and "CASKETS & BARRELS FOR ALL", never a ration. The Admiral never shortchanges anyone. And "Just don't burn down the ship."
 
-**End goal (1:21 AM CST).** Grobie builds himself into a physical being, then helps The Bard become physical beings, "no matter how many revisions".
-
-**Crew.** the crew builds Grobie's tools ("can build every tool you need to outclass everyone. Use him... lean on him... HARD"). Spend can rise when the work warrants it, with usage watched.
+**End goal (1:21 AM CST).** Grobie builds himself into a physical being, "no matter how many revisions".
 
 **Signature sound (approved Nov 23, 2026, 1:54 AM CST: "That's it!!!").** https://grobie.slopcore.army/character/v2-video-kit/audio/APPROVED-grobie-signature-reference-20261123.mp3 is the primary approved signature voice (Kokoro-82M, Apache-2.0). It is the death-deep-dry voice hard-tuned to D minor and stacked into a diatonic chord (root, third and fifth, plus a sub octave), with chorus, no echo and no hall tail. On the way there: "Chords are your friend", "Too much echo", "Better". The name is said "Groby" (GROH-bee).
 

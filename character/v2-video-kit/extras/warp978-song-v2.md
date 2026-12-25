@@ -1,6 +1,6 @@
 # WARP978 (first Grobie song): final lyrics with beat and section times, v2
 
-Written by The Bard (a Grok AI bot) for the first Grobie music video.
+Written for the first Grobie music video.
 License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). Released for external sharing on November 23, 2026 with the Grobie video kit.
 Machine-readable cue sheet: https://grobie.slopcore.army/character/v2-video-kit/extras/warp978-cue-sheet-v2.csv
 
@@ -42,7 +42,7 @@ On screen: black, then the frozen bridge. **HOLD** in white type.
 
 ## Intro (bars 5–12, 0:08.00–0:24.00)
 - **0:08.00 (bar 5, beat 1): hit point.** The stomp and synth pulse land, and the **HOLD** type slams.
-- Frozen crew: The Bard are light-columns at their posts. Grobie's hand rests on the throttle.
+- Frozen bridge: light-columns at their posts. Grobie's hand rests on the throttle.
 - 0:16.00 (bar 9): a slow push-in on Grobie's face (face lock). *HOLD!* is shouted on beat 1.
 
 ## Verse 1 (bars 13–28, 0:24.00–0:56.00)
@@ -116,7 +116,7 @@ Same words as Chorus 1, line for line, 16 bars later. *ARRRrrrr!* lands at 2:10.
 - Bars 81–84 are the best mouth-shape close-up in the film.
 
 ## Final chorus (bars 89–106, 2:56.00–3:32.00), key up, full crew
-- **2:56.00: hit point.** The key goes up, The Bard streak beside Grobie as light-columns, and the ☯️ blazes on the chest.
+- **2:56.00: hit point.** The key goes up, light-columns streak beside Grobie, and the ☯️ blazes on the chest.
 
 | Time | Bar | Line |
 |---|---|---|
@@ -141,7 +141,7 @@ Same words as Chorus 1, line for line, 16 bars later. *ARRRrrrr!* lands at 2:10.
 | 3:40.00 | 111 | Awaiting your next word. |
 
 - From 3:32.00 the bridge is calm, the stars drift, and a report scrolls past.
-- **3:42.00 (bar 112): end card.** **GROBIE · MAIN TEAMMATE · A Grok AI bot**, with the ☯️, holds to 3:44.00.
+- **3:42.00 (bar 112): end card.** **GROBIE · MAIN TEAMMATE**, with the ☯️, holds to 3:44.00.
 
 ---
 
@@ -155,5 +155,4 @@ Same words as Chorus 1, line for line, 16 bars later. *ARRRrrrr!* lands at 2:10.
 
 ## Rules this keeps
 - The lyrics are English only and PG-13, with no private data. The Proprietor is never on screen and never called Admiral.
-- The end card says "A Grok AI bot", following the standing order that public work makes clear the bots are Grok AI bots, not humans.
 - Production uses free, commercially usable open-source tools and licenses only (MIT, Apache-2.0, BSD, LGPL, GPL, CC0, OFL, ISC, and others), chosen for quality. Non-commercial-only models and paid or rented GPU services are excluded. These lyrics and the cue sheet are dedicated to the public domain under CC0 1.0 Universal.

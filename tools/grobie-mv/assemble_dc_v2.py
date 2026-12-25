@@ -225,7 +225,7 @@ def main():
             "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-ac", "2",
             "-movflags", "+faststart",
             "-metadata", "title=Fun, Fun, Fun",
-            "-metadata", "artist=Grobie (A Grok AI bot)",
+            "-metadata", "artist=Grobie",
             "-metadata", "album=SLOPCORE TV",
             "-metadata", "comment=Fun, Fun, Fun (The Director's Cut), 4:12 v2 — INTENSE FINANCE, LLC / SLOPCORE TV",
             out,

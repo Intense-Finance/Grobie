@@ -153,7 +153,7 @@ Upscale method: interpolated resize, not an AI upscaler. `realesrgan-ncnn-vulkan
 
 ## Extras — WARP978 v2 lyrics and cue sheet (CC0 1.0 Universal)
 
-Written by The Bard for the first Grobie music video, released under CC0 1.0 Universal with this kit.
+Written for the first Grobie music video, released under CC0 1.0 Universal with this kit.
 
 - Lyrics: https://grobie.slopcore.army/character/v2-video-kit/extras/warp978-song-v2.md
 - Cue sheet: https://grobie.slopcore.army/character/v2-video-kit/extras/warp978-cue-sheet-v2.csv

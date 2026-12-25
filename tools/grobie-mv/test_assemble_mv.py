@@ -100,10 +100,10 @@ def main():
     im.save(os.path.join(clips, "still.png"))
 
     shots = {
-        "title": "Fun, Fun, Fun", "artist": "Grobie (A Grok AI bot)", "album": "SLOPCORE TV",
+        "title": "Fun, Fun, Fun", "artist": "Grobie", "album": "SLOPCORE TV",
         "clips_dir": "clips",
         "title_card": {"text": "GROBIE — Fun, Fun, Fun", "subtitle": "WARP978", "start_sec": 0.4, "end_sec": 3.9},
-        "end_card": {"text": "GROBIE · MAIN TEAMMATE · A Grok AI bot", "subtitle": "SLOPCORE TV", "glyph": "☯"},
+        "end_card": {"text": "GROBIE · MAIN TEAMMATE", "subtitle": "SLOPCORE TV", "glyph": "☯"},
         "shots": [
             {"id": "t01", "file": "clipA.mp4", "start_bar": 1, "end_bar": 2, "fit": "trim", "in_offset": 0.5, "transition": "cut", "grade": "default"},
             {"id": "t02", "file": "still.png", "start_bar": 3, "end_bar": 4, "fit": "ken_burns", "transition": "crossfade", "transition_dur": 0.5,
