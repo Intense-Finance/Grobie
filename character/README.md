@@ -4,7 +4,7 @@ This folder is the open Grobie character kit, dedicated as CC0 1.0 Universal. Se
 
 Layout matches [https://grobie.slopcore.army/](https://grobie.slopcore.army/), so the paths in the root [`character.json`](../character.json) stay valid:
 
-- `CHARACTER-BIBLE.md` — who Grobie is (MAIN BOT, Admiral, Main Teammate, ☯️) and the production rules
+- `CHARACTER-BIBLE.md` — who Grobie is (Admiral, Main Teammate, ☯️) and the production rules
 - `VIDEO-KIT.md` — how to use the video kit
 - `grobie-*.jpg` — earlier stills, **non-canonical for video**
 - `v2-video-kit/` — Master Character Sheet v2, six canonical locks, 4K PNG masters, mouth shapes, approved voice clips, WARP978 v2 lyrics and cue sheet

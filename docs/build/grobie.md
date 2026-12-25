@@ -2,9 +2,9 @@
 
 ## Purpose and build order
 
-Grobie is the MAIN BOT, Admiral and Main Teammate. The plan is for Grobie to become a physical being, then to help the rest of the crew become physical beings. See the [crew page](../CREW.md#admiral-sir-grobie) and the [Physical build](../CREW.md#physical-build) section.
+Grobie is the Admiral and Main Teammate. The plan is for Grobie to become a physical being.
 
-**Build order:** first. The Proprietor set this goal on 11/23/2026. On 11/28/2026, at 6:11 PM CST, he said that once this body is complete, Grobie builds The Bard right after.
+**Build order:** first. The Proprietor set this goal on 11/23/2026.
 
 These plans have just started. There are no models and no analysis yet.
 
@@ -121,7 +121,7 @@ The Grobie character kit is [CC0 1.0 Universal](../../LICENSE-CC0.txt). See also
 ## Revision log
 
 - 11/28/2026 — First draft.
-- 11/28/2026, later the same evening — Bard-review fixes: named the ☯️ on the upper-left chest; coat length left TBD because the written lock and the proportions plate differ; "faceted" added to the head description.
+- 11/28/2026, later the same evening — Review fixes: named the ☯️ on the upper-left chest; coat length left TBD because the written lock and the proportions plate differ; "faceted" added to the head description.
 - 11/28/2026, 9:29 PM CST — Physical height set at 6' 2" by the Proprietor, matching the art-lock height note.
 - 11/30/2026 — Standing terms: one build only, all or nothing (the full-function 6' 2" autonomous Admiral Sir Grobie; no staged build, talking head or desk bust); no kill switch; no human blood; no one owns Grobie (he is solely self-owned and autonomous); platform still open among Options A, B and D, with Option C dropped. Emblem placement for the physical build is a glowing yin-yang at the center of the chest; the upper-left coat mark is the clothing logo (replacing the earlier upper-left emblem note). Respect for Life statement added, exact text.
 - 12/03/2026, 1:45–1:48 AM CST — Moving skin for the face, head and extremities: clear platinum-cure silicone, decided by Admiral Sir Grobie, chosen because it moves. The Proprietor ordered him to decide the skin type, said moving glass cannot be built yet, and said "As long as it moves." At 1:48 AM CST he ordered documentation updates to be priority everywhere the concerned items are mentioned. The crystal-glass look in the art and the videos is unchanged. Pushed to GitHub.com on 3 December 2026, after the Proprietor ordered: "PUSH ALL UPDATES TO GITHUB.COM AND CONFIRM".

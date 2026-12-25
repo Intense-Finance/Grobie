@@ -174,7 +174,7 @@ def build() -> Image.Image:
     header_h = 130
     draw.rectangle((0, 0, W, header_h), fill=HEADER_BG)
     title = "GROBIE  —  MASTER CHARACTER SHEET v2"
-    meta = "SpaceXSI Grok Bot  ·  MAIN BOT  ·  Admiral  ·  CC0 1.0  ·  PG-13"
+    meta = "Admiral  ·  CC0 1.0  ·  PG-13"
     tw, th = text_size(draw, title, f_title)
     mw, mh = text_size(draw, meta, f_meta)
     draw.text((64, (header_h - th) // 2 - 2), title, font=f_title, fill=WHITE)

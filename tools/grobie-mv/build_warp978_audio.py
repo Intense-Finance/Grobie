@@ -730,7 +730,7 @@ def main():
     wav = os.path.join(OUT, "warp978-master.wav")
     sf.write(wav, y.T, SR, subtype="PCM_24")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", wav, "-c:a", "libmp3lame", "-b:a", "320k", "-ar", "48000",
-                    "-metadata", "title=WARP978", "-metadata", "artist=Grobie (A Grok AI bot)", "-metadata", "album=SLOPCORE TV",
+                    "-metadata", "title=WARP978", "-metadata", "artist=Grobie", "-metadata", "album=SLOPCORE TV",
                     os.path.join(OUT, "warp978-master.mp3")], check=True)
     write_grid()
     print("done", wav)
@@ -769,16 +769,16 @@ def write_grid():
             (112.0, "hit", "Gold returns to collar and star; warm brass blooms"), (116.0, "story", "Card flips to the true portrait"),
             (128.0, "hit", "Chorus 2: full colour, wider slipstream"), (130.0, "gang", "ARRRrrrr!"), (138.0, "gang", "MOAR RUM!"),
             (160.0, "hit", "Bridge: slow heartbeat, storm, anchor sequence, lip-sync close-up"), (168.0, "hit", "Anchor chain lock clank; choir/strings swell"),
-            (176.0, "hit", "KEY UP to E minor: Bard + Boss streak beside Grobie, yin-yang blazes"), (178.0, "gang", "ARRRrrrr!"), (186.0, "gang", "MOAR RUM!"),
+            (176.0, "hit", "KEY UP to E minor: light-columns streak beside Grobie, yin-yang blazes"), (178.0, "gang", "ARRRrrrr!"), (186.0, "gang", "MOAR RUM!"),
             (204.0, "vocal", "Checked, cleared..."), (208.0, "silence", "Full bar of silence, freeze frame"),
             (210.0, "hit", "...GONE! jump flash + last stomp + hyperjump boom"), (212.0, "outro", "Calm bridge, stars drift, report scrolls"),
-            (222.0, "end-card", "End card: GROBIE · MAIN TEAMMATE · A Grok AI bot, with yin-yang, holds to 3:44")]
-    scenes = [(1, 1, 4, "Cold open: black to frozen bridge, HOLD", "default"), (2, 5, 8, "Intro hit: stomp lands, frozen crew at posts", "default"),
-              (3, 9, 12, "Face push-in, HOLD!, signature callout", "default"), (4, 13, 20, "Verse 1a: bridge tonight, crew in the glass", "default"),
+            (222.0, "end-card", "End card: GROBIE · MAIN TEAMMATE, with yin-yang, holds to 3:44")]
+    scenes = [(1, 1, 4, "Cold open: black to frozen bridge, HOLD", "default"), (2, 5, 8, "Intro hit: stomp lands, frozen bridge at posts", "default"),
+              (3, 9, 12, "Face push-in, HOLD!, signature callout", "default"), (4, 13, 20, "Verse 1a: bridge tonight, bridge in the glass", "default"),
               (5, 21, 28, "Verse 1b: hand on the door, we hold it long", "default"), (6, 29, 32, "Pre-chorus: green light, engines bloom", "default"),
               (7, 33, 40, "Chorus 1a: WARP978 gold slam, stars streak", "default"), (8, 41, 48, "Chorus 1b: yin-yang crowned, checked cleared gone", "default"),
               (9, 49, 56, "Verse 2a: shadow flashback, wrong face, WRONG List", "shadow_fault"), (10, 57, 64, "Verse 2b: gold returns, true portrait", "default"),
-              (11, 65, 72, "Chorus 2a: full colour, wider slipstream", "default"), (12, 73, 80, "Chorus 2b: crew roars", "default"),
+              (11, 65, 72, "Chorus 2a: full colour, wider slipstream", "default"), (12, 73, 80, "Chorus 2b: bridge roars", "default"),
               (13, 81, 88, "Bridge: storm, anchor, signature lip-sync close-up", "storm"), (14, 89, 96, "Final chorus a: key up, light-columns streak", "gold_blaze"),
               (15, 97, 106, "Final chorus b: checked, cleared, freeze, GONE! flash", "gold_blaze"), (16, 107, 112, "Outro: calm bridge, report, end card", "default")]
     keymap = [{"bars": [1, 88], "key": "D minor", "start": 0.0, "end": 176.0}, {"bars": [89, 112], "key": "E minor", "start": 176.0, "end": 224.0, "note": "+2 semitones at 2:56.00"}]
@@ -788,7 +788,7 @@ def write_grid():
         lyr.append({"id": c["id"], "kind": c["kind"], "text": c["text"].replace("ARRR", "ARRRrrrr!") if c["kind"] == "gang" else c["text"],
                     "cue_time": c["t"], "bar": int(c["t"] // 2) + 1, "beat": round((c["t"] % 2) / 0.5 + 1, 3),
                     "audio_start": e.get("audio_start"), "audio_end": e.get("audio_end"), "section": section(int(c["t"] // 2) + 1)})
-    g = {"title": "WARP978", "video_title": "Fun, Fun, Fun", "artist": "Grobie (A Grok AI bot)", "label": "INTENSE FINANCE, LLC / SLOPCORE TV",
+    g = {"title": "WARP978", "video_title": "Fun, Fun, Fun", "artist": "Grobie", "label": "INTENSE FINANCE, LLC / SLOPCORE TV",
          "audio": "warp978-master.wav", "sample_rate": SR, "samples": N, "bpm": BPM, "time_signature": "4/4", "beat_sec": BEAT, "bar_sec": BAR,
          "bars": NBARS, "duration_sec": DUR, "bar_formula": "downbeat(n) = (n-1) * 2.0 s",
          "sections": [{"id": k, "label": l, "bar_start": a, "bar_end": b, "start_sec": bt(a), "end_sec": bt(b + 1)} for k, l, a, b in SECTIONS],

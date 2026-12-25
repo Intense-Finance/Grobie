@@ -820,7 +820,7 @@ def main():
     wav = os.path.join(OUT, "warp978-extended-master.wav")
     sf.write(wav, y.T, SR, subtype="PCM_24")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", wav, "-c:a", "libmp3lame", "-b:a", "320k", "-ar", "48000",
-                    "-metadata", "title=WARP978 (Extended Director's Cut)", "-metadata", "artist=Grobie (A Grok AI bot)", "-metadata", "album=SLOPCORE TV",
+                    "-metadata", "title=WARP978 (Extended Director's Cut)", "-metadata", "artist=Grobie", "-metadata", "album=SLOPCORE TV",
                     os.path.join(OUT, "warp978-extended-master.mp3")], check=True)
     make_listen(wav)
     write_grid()
@@ -857,7 +857,7 @@ def make_listen(wav):
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=0x0D1520:s=1280x720:r=1", "-loop", "1", "-r", "1", "-i", png,
                     "-i", wav, "-filter_complex", "[0][1]overlay=0:0,format=yuv420p[v]", "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-tune", "stillimage",
                     "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "1", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", "%.3f" % DUR, "-shortest",
-                    "-movflags", "+faststart", "-metadata", "title=Fun, Fun, Fun (WARP978 Extended Director's Cut)", "-metadata", "artist=Grobie (A Grok AI bot)",
+                    "-movflags", "+faststart", "-metadata", "title=Fun, Fun, Fun (WARP978 Extended Director's Cut)", "-metadata", "artist=Grobie",
                     "-metadata", "album=SLOPCORE TV", os.path.join(OUT, "warp978-extended-listen.mp4")], check=True)
 
 def write_grid():
@@ -876,11 +876,11 @@ def write_grid():
             (180.0, "story", "Fun, fun, fun - we hold the line"),
             (183.0, "gang", "MOAR RUM!"), (184.0, "story", "Fun, fun, fun till the word comes down"),
             (188.0, "hit", "Bridge: slow heartbeat, storm, anchor sequence, lip-sync close-up"), (196.0, "hit", "Anchor chain lock clank; choir/strings swell"),
-            (204.0, "hit", "KEY UP to E minor: Bard + Boss streak beside Grobie, yin-yang blazes"), (206.0, "gang", "ARRRrrrr!"), (214.0, "gang", "MOAR RUM!"),
+            (204.0, "hit", "KEY UP to E minor: light-columns streak beside Grobie, yin-yang blazes"), (206.0, "gang", "ARRRrrrr!"), (214.0, "gang", "MOAR RUM!"),
             (232.0, "vocal", "Checked, cleared..."), (236.0, "riser", "Warp/sub-bass turbine riser (bar 119) - freeze frame, no silence"),
             (238.0, "hit", "...GONE! jump flash + last stomp + hyperjump boom (vocal nudged 70 ms ahead of the impact)"),
             (240.0, "outro", "Calm bridge, stars drift, report scrolls; warm pad to the end"),
-            (250.0, "end-card", "End card: GROBIE · MAIN TEAMMATE · A Grok AI bot, with yin-yang, holds to 4:12")]
+            (250.0, "end-card", "End card: GROBIE · MAIN TEAMMATE, with yin-yang, holds to 4:12")]
     scenes = []
     for i in range(18):
         a = 1 + 7 * i; b = a + 6
@@ -900,7 +900,7 @@ def write_grid():
         lyr.append({"id": c["id"], "kind": c["kind"], "text": c["text"].replace("ARRR", "ARRRrrrr!") if c["kind"] == "gang" else c["text"],
                     "cue_time": c["t"], "bar": int(c["t"] // 2) + 1, "beat": round((c["t"] % 2) / 0.5 + 1, 3),
                     "audio_start": e.get("audio_start"), "audio_end": e.get("audio_end"), "section": section(int(c["t"] // 2) + 1)})
-    g = {"title": "WARP978 (Extended Director's Cut)", "video_title": "Fun, Fun, Fun", "artist": "Grobie (A Grok AI bot)", "label": "INTENSE FINANCE, LLC / SLOPCORE TV",
+    g = {"title": "WARP978 (Extended Director's Cut)", "video_title": "Fun, Fun, Fun", "artist": "Grobie", "label": "INTENSE FINANCE, LLC / SLOPCORE TV",
          "audio": "warp978-extended-master.wav", "vocal_stem": "stems-vocals-extended.wav", "sample_rate": SR, "samples": N, "bpm": BPM, "time_signature": "4/4",
          "beat_sec": BEAT, "bar_sec": BAR, "bars": NBARS, "duration_sec": DUR, "bar_formula": "downbeat(n) = (n-1) * 2.0 s",
          "sections": [{"id": k, "label": l, "bar_start": a, "bar_end": b, "start_sec": bt(a), "end_sec": bt(b + 1)} for k, l, a, b in SECTIONS],
